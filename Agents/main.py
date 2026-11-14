@@ -8,6 +8,7 @@ Uses pythonnet (coreclr) to load the compiled CoreEngine DLL.
 from __future__ import annotations
 
 import random
+import os
 import numpy as np
 import gymnasium as gym
 
@@ -57,7 +58,7 @@ class TicketToRideEnv(gym.Env):
         cs_agents.Add(Player(None, PlayerColor(2)))
 
         # Here we can change it to Record/Replay
-        self.gm = GameManager(cs_agents, GameMode.Live, DotNetRandom(current_seed), RECORDING_PATH)
+        self.gm = GameManager(cs_agents, DotNetRandom(current_seed), GameMode.Live, RECORDING_PATH)
 
         self.gm.BeginGame()
 
@@ -171,9 +172,18 @@ def train_loop():
 
     env = ActionMasker(env, mask_fn)
 
-    model = MaskablePPO("MlpPolicy", env, verbose=1, learning_rate=0.0003, device="cuda")
+    model_path = "ppo_ticket_to_ride.zip"
 
-    model.learn(total_timesteps=10000)
+    if os.path.exists(model_path):
+        print(f"🔄 Found existing model! Loading from '{model_path}'...")
+        model = MaskablePPO.load(model_path, env=env, device="cuda")
+    else:
+        print("✨ No saved model found. Creating a new neural network from scratch...")
+        model = MaskablePPO("MlpPolicy", env, verbose=1, learning_rate=0.0003, device="cuda")
+
+    print("🧠 Starting training...")
+
+    model.learn(total_timesteps=10000, reset_num_timesteps=False)
 
     model.save("ppo_ticket_to_ride")
     print("✅ Model trained and saved as 'ppo_ticket_to_ride.zip'")

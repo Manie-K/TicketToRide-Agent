@@ -344,7 +344,7 @@ namespace CoreEngine.Game
         // ── End-game scoring ──────────────────────────────────────────────────────
         private void CalculateFinalScores()
         {
-            Console.WriteLine("\n═══ FINAL SCORING ═══\n");
+            Console.WriteLine("\n==== FINAL SCORING ====\n");
 
             // Station bonus: +4 per unused station
             foreach (var player in Players)
@@ -373,20 +373,20 @@ namespace CoreEngine.Game
                 foreach (var w in winners)
                 {
                     w.Score += 10;
-                    Console.WriteLine($"  ★ {w} gets European Express bonus (+10 pts) — path length {maxPath}");
+                    Console.WriteLine($"  - {w} gets European Express bonus (+10 pts) — path length {maxPath}");
                 }
             }
         }
 
         private void AnnounceWinner()
         {
-            Console.WriteLine("\n═══ FINAL SCORES ═══");
+            Console.WriteLine("\n==== FINAL SCORES ====");
             foreach (var p in Players.OrderByDescending(p => p.Score))
                 Console.WriteLine($"  {p}: {p.Score} pts  " +
                     $"(tickets completed: {Scorer.CompletedTicketCount(p)} / {p.TicketsHand.Count})");
 
             var winner = Scorer.DetermineWinner(Players, Routes);
-            Console.WriteLine($"\n🏆 Winner: {winner}");
+            Console.WriteLine($"\nWinner: {winner}");
         }
     }
 }

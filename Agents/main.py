@@ -18,7 +18,7 @@ load("coreclr")
 
 import clr
 
-DLL_PATH = r"..\Core\CoreEngine\bin\Debug\net8.0\CoreEngine"
+DLL_PATH = r"..\Core\CoreEngine\bin\Debug\net10.0\CoreEngine"
 RECORDING_PATH = r"..\recording.txt"
 clr.AddReference(DLL_PATH)
 
@@ -30,6 +30,14 @@ from System import Random as DotNetRandom  # type: ignore
 # ── RL Imports ────────────────────────────────────────────────────────────────
 from sb3_contrib import MaskablePPO
 from sb3_contrib.common.wrappers import ActionMasker
+
+# Transcript-inspired opponents. Keep heuristic_agents.py beside this script.
+from heuristic_agents import (
+    hoard_and_finish_agent, fast_builder_agent, pure_hoarder_agent, reset_agent_clock
+)
+
+# Used by training-mode fast-forwarding; vary opponents to reduce policy overfit.
+HEURISTIC_OPPONENTS = (hoard_and_finish_agent, fast_builder_agent)
 
 MAX_POSSIBLE_ACTIONS = 100
 
@@ -61,6 +69,7 @@ class TicketToRideEnv(gym.Env):
         self.gm = GameManager(cs_agents, DotNetRandom(current_seed), GameMode.Live, RECORDING_PATH)
 
         self.gm.BeginGame()
+        reset_agent_clock(self.gm)
 
         # If agent is trained and is not the first player, first do other players steps
         if self.training_mode:
@@ -106,7 +115,12 @@ class TicketToRideEnv(gym.Env):
         while not self.gm.IsGameOver and self.gm.Players.IndexOf(self.gm.CurrentPlayer) != self.rl_agent_idx:
             choices = self.gm.CurrentChoices
             if choices.Count > 0:
-                opp_action = random.randrange(choices.Count)
+                # Stable strategy per opponent: mix the robust Hoard-and-Finish
+                # policy with the early-building Fast Builder from the transcript.
+                opp_idx = int(self.gm.Players.IndexOf(self.gm.CurrentPlayer))
+                policy = HEURISTIC_OPPONENTS[(opp_idx - self.rl_agent_idx - 1) % len(HEURISTIC_OPPONENTS)]
+                opp_action = policy(self._get_obs(), self._get_info(), self.gm)
+                opp_action = max(0, min(int(opp_action), choices.Count - 1))
                 self.gm.Step(opp_action)
             else:
                 break # fallback
@@ -183,7 +197,7 @@ def train_loop():
 
     print("🧠 Starting training...")
 
-    model.learn(total_timesteps=10000, reset_num_timesteps=False)
+    model.learn(total_timesteps=100_000, reset_num_timesteps=False)
 
     model.save("ppo_ticket_to_ride")
     print("✅ Model trained and saved as 'ppo_ticket_to_ride.zip'")
@@ -211,7 +225,7 @@ def game_loop():
     agent_behaviors = {
         0: lambda obs, info: rl_agent(obs, info, gm, model),
         1: lambda obs, info: human_agent(obs, info, gm),
-        2: lambda obs, info: random_agent(obs, info, gm)
+        2: lambda obs, info: hoard_and_finish_agent(obs, info, gm)
     }
 
     while not done:

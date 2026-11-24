@@ -6,7 +6,7 @@ public class HandShowcaseTester : MonoBehaviour
     [Header("Wrzuc tutaj wszystkie swoje kolory kart z folderu:")]
     public List<Sprite> allPossibleCards = new List<Sprite>();
 
-    // Funkcja uruchomi siê automatycznie zaraz po klikniêciu PLAY
+    // Funkcja uruchomi siï¿½ automatycznie zaraz po klikniï¿½ciu PLAY
     void Start()
     {
         if (PlayerHandUIController.instance == null)
@@ -15,43 +15,43 @@ public class HandShowcaseTester : MonoBehaviour
             return;
         }
 
-        // Uruchamiamy pokaz z opóŸnieniem czasowym, ¿eby wszystko ³adnie zobaczyæ
-        StartCoroutine(RunShowcaseRoutine());
+        // Uruchamiamy pokaz z opï¿½nieniem czasowym, ï¿½eby wszystko ï¿½adnie zobaczyï¿½
+        //StartCoroutine(RunShowcaseRoutine());
     }
 
     System.Collections.IEnumerator RunShowcaseRoutine()
     {
-        // Czekamy pó³ sekundy na start, a¿ Unity za³aduje scenê
+        // Czekamy pï¿½ sekundy na start, aï¿½ Unity zaï¿½aduje scenï¿½
         yield return new WaitForSeconds(0.5f);
 
-        Debug.Log("--- FAZA 1: Wyk³adamy wszystkie mo¿liwe karty po kolei ---");
+        Debug.Log("--- FAZA 1: Wykï¿½adamy wszystkie moï¿½liwe karty po kolei ---");
         foreach (Sprite card in allPossibleCards)
         {
             if (card != null)
             {
                 PlayerHandUIController.instance.AddCardToHand(card);
-                // Czekamy 0.3 sekundy miêdzy ka¿d¹ kart¹, ¿eby zobaczyæ jak wachlarz roœnie!
+                // Czekamy 0.3 sekundy miï¿½dzy kaï¿½dï¿½ kartï¿½, ï¿½eby zobaczyï¿½ jak wachlarz roï¿½nie!
                 yield return new WaitForSeconds(0.3f);
             }
         }
 
-        // Czekamy 1.5 sekundy przerwy przed pokazem liczników
+        // Czekamy 1.5 sekundy przerwy przed pokazem licznikï¿½w
         yield return new WaitForSeconds(1.5f);
 
-        Debug.Log("--- FAZA 2: Zwiêkszamy liczniki dla 3 pierwszych kart ---");
+        Debug.Log("--- FAZA 2: Zwiï¿½kszamy liczniki dla 3 pierwszych kart ---");
         for (int i = 0; i < 3; i++)
         {
-            // Sprawdzamy na wszelki wypadek czy mamy tyle kart na liœcie
+            // Sprawdzamy na wszelki wypadek czy mamy tyle kart na liï¿½cie
             if (allPossibleCards.Count > i && allPossibleCards[i] != null)
             {
-                // Dorzucamy drug¹ tak¹ sam¹ kartê -> nasz s³ownik w PlayerHandUIController to wykryje!
+                // Dorzucamy drugï¿½ takï¿½ samï¿½ kartï¿½ -> nasz sï¿½ownik w PlayerHandUIController to wykryje!
                 PlayerHandUIController.instance.AddCardToHand(allPossibleCards[i]);
 
-                // Krótka przerwa miêdzy klikniêciami
+                // Krï¿½tka przerwa miï¿½dzy klikniï¿½ciami
                 yield return new WaitForSeconds(0.5f);
             }
         }
 
-        Debug.Log("Pokaz zakoñczony sukcesem!");
+        Debug.Log("Pokaz zakoï¿½czony sukcesem!");
     }
 }

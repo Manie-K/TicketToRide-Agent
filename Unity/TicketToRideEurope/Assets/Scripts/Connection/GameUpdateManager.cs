@@ -55,7 +55,7 @@ public class GameUpdateManager : MonoBehaviour
 
             try
             {
-                GameState? state = JsonUtility.FromJson<GameState>(json);
+                GameState state = JsonUtility.FromJson<GameState>(json);
 
                 if (state != null)
                 {

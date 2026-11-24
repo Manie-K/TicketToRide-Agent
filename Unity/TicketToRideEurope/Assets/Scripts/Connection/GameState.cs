@@ -8,59 +8,59 @@ namespace CoreEngine.Game
     [Serializable]
     public class GameState
     {
-        public int TurnNumber { get; set; }
-        public int CurrentPlayerIndex { get; set; }
-        public bool IsGameOver { get; set; }
-        public bool IsLastRound { get; set; }
-        public string LastAction { get; set; } = string.Empty;
+        public int TurnNumber;
+        public int CurrentPlayerIndex;
+        public bool IsGameOver;
+        public bool IsLastRound ;
+        public string LastAction = string.Empty;
 
-        public int TrainCardDeckCount { get; set; }
-        public int TrainCardDiscardCount { get; set; }
-        public int TicketDeckCount { get; set; }
+        public int TrainCardDeckCount ;
+        public int TrainCardDiscardCount ;
+        public int TicketDeckCount ;
 
-        public List<int> FaceUpCards { get; set; } = new();
+        public List<int> FaceUpCards = new();
 
-        public List<ClaimedRouteDto> ClaimedRoutes { get; set; } = new();
-        public List<StationDto> BuiltStations { get; set; } = new();
+        public List<ClaimedRouteDto> ClaimedRoutes = new();
+        public List<StationDto> BuiltStations = new();
 
-        public List<PlayerStateDto> Players { get; set; } = new();
+        public List<PlayerStateDto> Players = new();
     }
 
     [Serializable]
     public class PlayerStateDto
     {
-        public int PlayerIndex { get; set; }
-        public string Name { get; set; } = string.Empty;
-        public int Score { get; set; }
-        public int RemainingTrains { get; set; }
-        public int RemainingStations { get; set; }
+        public int PlayerIndex ;
+        public string Name = string.Empty;
+        public int Score ;
+        public int RemainingTrains ;
+        public int RemainingStations ;
 
-        public List<int> TrainCardCounts { get; set; } = new();
+        public List<int> TrainCardCounts = new();
 
-        public List<TicketDto> Tickets { get; set; } = new();
+        public List<TicketDto> Tickets = new();
     }
 
     [Serializable]
     public class ClaimedRouteDto
     {
-        public int RouteId { get; set; }
-        public int OwnerPlayerIndex { get; set; }
+        public int RouteId ;
+        public int OwnerPlayerIndex ;
     }
 
     [Serializable]
     public class StationDto
     {
-        public int CityId { get; set; }
-        public int OwnerPlayerIndex { get; set; }
+        public int CityId ;
+        public int OwnerPlayerIndex ;
     }
 
     [Serializable]
     public class TicketDto
     {
-        public int TicketId { get; set; }
-        public int FromCityId { get; set; }
-        public int ToCityId { get; set; }
-        public int Points { get; set; }
-        public bool IsCompleted { get; set; }
+        public int TicketId ;
+        public int FromCityId ;
+        public int ToCityId ;
+        public int Points ;
+        public bool IsCompleted ;
     }
 }

@@ -11,7 +11,7 @@ public class TurnShowcaseTester : MonoBehaviour
     public float timeBetweenTurns = 5f;
 
     // Przyk³adowe imiona do wyœwietlenia na banerze
-    private List<string> sampleNames = new List<string>() { "Kot", "Pies", "Królik", "Papuga", "W¹¿" };
+    private List<string> sampleNames = new List<string>() { "Kot", "Pies", "Królik" };
     private int currentTestPlayer = 1;
 
     void Start()
@@ -23,7 +23,7 @@ public class TurnShowcaseTester : MonoBehaviour
         // Przekazujemy liczbê graczy ORAZ ca³¹ listê imion na start!
         TurnUIController.instance.InitializePlayerList(testTotalPlayers, sampleNames);
 
-        InvokeRepeating("SimulateNextTurn", 1f, timeBetweenTurns);
+        //InvokeRepeating("SimulateNextTurn", 1f, timeBetweenTurns);
     }
 
     void SimulateNextTurn()

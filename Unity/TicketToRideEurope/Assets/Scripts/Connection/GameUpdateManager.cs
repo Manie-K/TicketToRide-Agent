@@ -1,18 +1,47 @@
 using System;
+using System.Collections.Concurrent;
+using System.Collections.Generic;
+using System.Linq;
 using System.Net.Sockets;
+using System.Text;
 using System.Threading.Tasks;
-using GameState;
-// Some usings are missing - simple alt+enter will fix
+using CoreEngine;
+using CoreEngine.Game;
+using UnityEngine;
 
 public class GameUpdateManager : MonoBehaviour
 {
-    // These must be the same in C# core project! Possible to define them in file somewhere
-    private const string host = "127.0.0.1";
     private const int port = 5000;
+    private static readonly ConcurrentQueue<GameState> pendingStates = new();
 
-    public override void Start()
+    [SerializeField] private RouteClickDetector[] routeVisualsById;
+    [SerializeField] private CardSpriteMapping[] cardSprites;
+
+    private readonly int[] displayedHandCounts = new int[Enum.GetValues(typeof(TrainColor)).Length];
+    private int displayedHandPlayerIndex = -1;
+
+    [Serializable]
+    private class CardSpriteMapping
     {
-        _ = Task.Run(() => Listen());
+        public TrainColor Color;
+        public Sprite Sprite;
+    }
+
+    private void Start()
+    {
+        _ = Task.Run(Listen);
+    }
+
+    private void Update()
+    {
+        if (!pendingStates.TryDequeue(out GameState state)) return;
+
+        while (pendingStates.TryDequeue(out GameState latestState))
+        {
+            state = latestState;
+        }
+
+        ApplyPlayerState(state);
     }
 
     public static async Task Listen()
@@ -22,17 +51,18 @@ public class GameUpdateManager : MonoBehaviour
         while (true)
         {
             UdpReceiveResult result = await listener.ReceiveAsync();
+            string json = Encoding.UTF8.GetString(result.Buffer);
 
             try
             {
-                GameState? state = JsonSerializer.Deserialize<GameState>(result.Buffer);
+                GameState? state = JsonUtility.FromJson<GameState>(json);
 
                 if (state != null)
                 {
                     OnGameStateReceived(state);
                 }
             }
-            catch (JsonException ex)
+            catch (Exception ex)
             {
                 Console.WriteLine($"Invalid packet: {ex.Message}");
             }
@@ -42,6 +72,174 @@ public class GameUpdateManager : MonoBehaviour
 
     private static void OnGameStateReceived(GameState state)
     {
-        // Franek - tu pole do popisu
+        if (state != null)
+        {
+            pendingStates.Enqueue(state);
+        }
+    }
+
+    private void ApplyPlayerState(GameState state)
+    {
+        if (state.Players == null) return;
+
+        List<PlayerStateDto> players = state.Players
+            .OrderBy(player => player.PlayerIndex)
+            .ToList();
+
+        if (TurnUIController.instance != null)
+        {
+            List<string> playerNames = players
+                .Select(player => player.Name ?? string.Empty)
+                .ToList();
+
+            TurnUIController.instance.InitializePlayerList(players.Count, playerNames);
+
+            foreach (PlayerStateDto player in players)
+            {
+                int playerNumber = player.PlayerIndex + 1;
+                TurnUIController.instance.UpdatePlayerCarriagesUI(playerNumber, player.RemainingTrains);
+                TurnUIController.instance.UpdatePlayerPointsUI(playerNumber, player.Score);
+            }
+        }
+
+        PlayerStateDto currentPlayer = players.FirstOrDefault(
+            player => player.PlayerIndex == state.CurrentPlayerIndex);
+
+        int currentPlayerNumber = currentPlayer != null
+            ? currentPlayer.PlayerIndex + 1
+            : TurnUIController.currentActivePlayer;
+
+        if (currentPlayer != null)
+        {
+            TurnUIController.currentActivePlayer = currentPlayerNumber;
+
+            if (TurnUIController.instance != null)
+            {
+                TurnUIController.instance.SetActivePlayerTurn(currentPlayerNumber, currentPlayer.Name);
+            }
+
+            if (LocalPlayerUIController.instance != null)
+            {
+                LocalPlayerUIController.instance.UpdateLocalPlayerStats(
+                    currentPlayer.Name,
+                    currentPlayer.RemainingTrains,
+                    currentPlayer.RemainingStations);
+            }
+
+            ApplyCurrentPlayerHand(currentPlayer);
+        }
+
+        ApplyClaimedRoutes(state, currentPlayerNumber);
+    }
+
+    private void ApplyCurrentPlayerHand(PlayerStateDto player)
+    {
+        PlayerHandUIController handUI = PlayerHandUIController.instance;
+        if (handUI == null || player.TrainCardCounts == null) return;
+
+        if (displayedHandPlayerIndex != player.PlayerIndex)
+        {
+            ClearDisplayedHand(handUI);
+            displayedHandPlayerIndex = player.PlayerIndex;
+        }
+
+        for (int i = 0; i < displayedHandCounts.Length; i++)
+        {
+            Sprite cardSprite = GetCardSprite((TrainColor)i, handUI);
+            if (cardSprite == null) continue;
+
+            int targetCount = i < player.TrainCardCounts.Count
+                ? Mathf.Max(0, player.TrainCardCounts[i])
+                : 0;
+
+            while (displayedHandCounts[i] < targetCount)
+            {
+                handUI.AddCardToHand(cardSprite);
+                displayedHandCounts[i]++;
+            }
+
+            while (displayedHandCounts[i] > targetCount)
+            {
+                handUI.SpendCard(cardSprite);
+                displayedHandCounts[i]--;
+            }
+        }
+    }
+
+    private void ClearDisplayedHand(PlayerHandUIController handUI)
+    {
+        for (int i = 0; i < displayedHandCounts.Length; i++)
+        {
+            Sprite cardSprite = GetCardSprite((TrainColor)i, handUI);
+            if (cardSprite != null)
+            {
+                for (int count = 0; count < displayedHandCounts[i]; count++)
+                {
+                    handUI.SpendCard(cardSprite);
+                }
+            }
+
+            displayedHandCounts[i] = 0;
+        }
+    }
+
+    private Sprite GetCardSprite(TrainColor color, PlayerHandUIController handUI)
+    {
+        if (color == TrainColor.Locomotive && handUI.locomotiveSprite != null)
+        {
+            return handUI.locomotiveSprite;
+        }
+
+        if (cardSprites == null) return null;
+
+        foreach (CardSpriteMapping mapping in cardSprites)
+        {
+            if (mapping != null && mapping.Color == color)
+            {
+                return mapping.Sprite;
+            }
+        }
+
+        return null;
+    }
+
+    private void ApplyClaimedRoutes(GameState state, int activePlayerNumber)
+    {
+        if (state.ClaimedRoutes == null || routeVisualsById == null) return;
+
+        int previousPlayerNumber = TurnUIController.currentActivePlayer;
+        try
+        {
+            foreach (ClaimedRouteDto route in state.ClaimedRoutes)
+            {
+                if (route == null || route.RouteId < 0 || route.RouteId >= routeVisualsById.Length)
+                {
+                    continue;
+                }
+
+                if (route.OwnerPlayerIndex < 0 || route.OwnerPlayerIndex >= state.Players.Count)
+                {
+                    continue;
+                }
+
+                RouteClickDetector routeVisual = routeVisualsById[route.RouteId];
+                if (routeVisual == null
+                    || routeVisual.playerWagonSprites == null
+                    || route.OwnerPlayerIndex >= routeVisual.playerWagonSprites.Length
+                    || routeVisual.playerWagonSprites[route.OwnerPlayerIndex] == null)
+                {
+                    continue;
+                }
+
+                TurnUIController.currentActivePlayer = route.OwnerPlayerIndex + 1;
+                routeVisual.BuildRouteVisuals();
+            }
+        }
+        finally
+        {
+            TurnUIController.currentActivePlayer = activePlayerNumber > 0
+                ? activePlayerNumber
+                : previousPlayerNumber;
+        }
     }
 }

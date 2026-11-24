@@ -48,6 +48,8 @@ namespace CoreEngine.Game
         private bool finalRound = false;
         private int finalRoundTurnsLeft = 0;
 
+        public int TurnNumber { get; private set; } = 0;
+
         // ── Actions ───────────────────────────────────────────────────────────────
         private readonly GameAction[] allGameActions =
         {
@@ -99,6 +101,7 @@ namespace CoreEngine.Game
             IsGameOver = false;
             finalRound = false;
             finalRoundTurnsLeft = 0;
+            TurnNumber = 0;
 
             // 1. Deal 4 train cards to each player
             foreach (var player in Players)
@@ -138,10 +141,7 @@ namespace CoreEngine.Game
 
             resolver?.Invoke(choiceIndex);
 
-            Connection.SendGameStateUpdate(new GameState
-            {
-                TestProperty = 10
-            });
+            Connection.SendGameStateUpdate(ExportGameState());
         }
 
         public void ReplayStep()
@@ -229,6 +229,7 @@ namespace CoreEngine.Game
             // Advance to next player
             int nextIdx = (Players.IndexOf(CurrentPlayer) + 1) % Players.Count;
             CurrentPlayer = Players[nextIdx];
+            TurnNumber++;
 
             StartTurn();
         }
@@ -539,6 +540,89 @@ namespace CoreEngine.Game
             }
 
             return obs.ToArray();
+        }
+
+        public GameState ExportGameState(string lastActionDescription = "")
+        {
+            var state = new GameState
+            {
+                TurnNumber = this.TurnNumber,
+                CurrentPlayerIndex = this.Players.IndexOf(this.CurrentPlayer),
+                IsGameOver = this.IsGameOver,
+                IsLastRound = this.finalRound,
+                LastAction = lastActionDescription,
+
+                TrainCardDeckCount = this.TrainsDeck.DeckSize,
+                TrainCardDiscardCount = this.UsedCardsDeck.DeckSize,
+                TicketDeckCount = this.TicketsDeck.DeckSize,
+                FaceUpCards = this.FaceUpCards
+                    .Select(card => card == null
+                        ? -1
+                        : (card.IsLocomotive ? (int)TrainColor.Locomotive : (int)card.Color))
+                    .ToList()
+            };
+
+            for (int i = 0; i < this.Routes.Count; i++)
+            {
+                var route = this.Routes[i];
+                if (route.IsClaimed && route.ClaimedBy != null)
+                {
+                    state.ClaimedRoutes.Add(new ClaimedRouteDto
+                    {
+                        RouteId = i,
+                        OwnerPlayerIndex = this.Players.IndexOf(route.ClaimedBy)
+                    });
+                }
+            }
+
+            for (int i = 0; i < this.Cities.Count; i++)
+            {
+                var city = this.Cities[i];
+                if (city.StationOwner != null)
+                {
+                    state.BuiltStations.Add(new StationDto
+                    {
+                        CityId = i,
+                        OwnerPlayerIndex = this.Players.IndexOf(city.StationOwner)
+                    });
+                }
+            }
+
+            int colorCount = Enum.GetValues<TrainColor>().Length;
+
+            for (int i = 0; i < this.Players.Count; i++)
+            {
+                var p = this.Players[i];
+
+                var cardCounts = new int[colorCount];
+                foreach (var card in p.TrainsHand)
+                {
+                    int colorIdx = card.IsLocomotive ? (int)TrainColor.Locomotive : (int)card.Color;
+                    cardCounts[colorIdx]++;
+                }
+
+                var playerDto = new PlayerStateDto
+                {
+                    PlayerIndex = i,
+                    Name = p.ToString() ?? $"Player {i}",
+                    Score = p.Score,
+                    RemainingTrains = p.TrainsRemaining,
+                    RemainingStations = p.StationsRemaining,
+                    TrainCardCounts = cardCounts.ToList(),
+                    Tickets = p.TicketsHand.Select((t, idx) => new TicketDto
+                    {
+                        TicketId = idx,
+                        FromCityId = this.Cities.IndexOf(t.Origin),
+                        ToCityId = this.Cities.IndexOf(t.Destination),
+                        Points = t.Points,          
+                        IsCompleted = false
+                    }).ToList()
+                };
+
+                state.Players.Add(playerDto);
+            }
+
+            return state;
         }
 
     }

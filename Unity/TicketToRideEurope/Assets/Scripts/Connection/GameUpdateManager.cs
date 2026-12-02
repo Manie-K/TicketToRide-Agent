@@ -8,17 +8,43 @@ using System.Threading.Tasks;
 using CoreEngine;
 using CoreEngine.Game;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class GameUpdateManager : MonoBehaviour
 {
     private const int port = 5000;
     private static readonly ConcurrentQueue<GameState> pendingStates = new();
 
-    [SerializeField] private RouteClickDetector[] routeVisualsById;
+    private readonly Dictionary<string, RouteClickDetector> routesByKey = new();
+    private readonly Dictionary<string, StationClickDetector> stationsByCity = new(StringComparer.OrdinalIgnoreCase);
     [SerializeField] private CardSpriteMapping[] cardSprites;
+    [SerializeField] private Image[] faceUpCardSlots;
 
     private readonly int[] displayedHandCounts = new int[Enum.GetValues(typeof(TrainColor)).Length];
     private int displayedHandPlayerIndex = -1;
+
+    private void Awake()
+    {
+        foreach (RouteClickDetector route in FindObjectsByType<RouteClickDetector>(FindObjectsSortMode.None))
+        {
+            if (!string.IsNullOrEmpty(route.routeKey))
+            {
+                routesByKey[route.routeKey] = route;
+            }
+        }
+
+        foreach (StationClickDetector station in FindObjectsByType<StationClickDetector>(FindObjectsSortMode.None))
+        {
+            string rawName = station.gameObject.name.Trim();
+            string cityName = rawName.StartsWith("Station_", StringComparison.OrdinalIgnoreCase)
+                ? rawName.Substring("Station_".Length)
+                : rawName;
+
+            if (!string.IsNullOrEmpty(cityName))
+                stationsByCity[cityName] = station;
+        }
+        Debug.Log($"[GameUpdateManager] Załadowano {routesByKey.Count} tras.");
+    }
 
     [Serializable]
     private class CardSpriteMapping
@@ -130,6 +156,8 @@ public class GameUpdateManager : MonoBehaviour
         }
 
         ApplyClaimedRoutes(state, currentPlayerNumber);
+        ApplyBuiltStations(state, currentPlayerNumber);
+        ApplyFaceUpCards(state);
     }
 
     private void ApplyCurrentPlayerHand(PlayerStateDto player)
@@ -205,29 +233,28 @@ public class GameUpdateManager : MonoBehaviour
 
     private void ApplyClaimedRoutes(GameState state, int activePlayerNumber)
     {
-        if (state.ClaimedRoutes == null || routeVisualsById == null) return;
+        if (state.ClaimedRoutes == null || routesByKey == null) return;
 
         int previousPlayerNumber = TurnUIController.currentActivePlayer;
         try
         {
             foreach (ClaimedRouteDto route in state.ClaimedRoutes)
             {
-                if (route == null || route.RouteId < 0 || route.RouteId >= routeVisualsById.Length)
+                if (route == null || string.IsNullOrEmpty(route.RouteKey))
+                    continue;
+
+                if (!routesByKey.TryGetValue(route.RouteKey, out RouteClickDetector routeVisual) || routeVisual == null)
                 {
+                    Debug.LogWarning($"[GameUpdateManager] Nie znaleziono trasy o kluczu: {route.RouteKey}");
                     continue;
                 }
 
-                if (route.OwnerPlayerIndex < 0 || route.OwnerPlayerIndex >= state.Players.Count)
-                {
-                    continue;
-                }
-
-                RouteClickDetector routeVisual = routeVisualsById[route.RouteId];
-                if (routeVisual == null
-                    || routeVisual.playerWagonSprites == null
+                if (routeVisual.playerWagonSprites == null
+                    || route.OwnerPlayerIndex < 0
                     || route.OwnerPlayerIndex >= routeVisual.playerWagonSprites.Length
                     || routeVisual.playerWagonSprites[route.OwnerPlayerIndex] == null)
                 {
+                    Debug.LogWarning($"[GameUpdateManager] Brak sprite'a wagonika dla gracza {route.OwnerPlayerIndex} na trasie {route.RouteKey}");
                     continue;
                 }
 
@@ -240,6 +267,59 @@ public class GameUpdateManager : MonoBehaviour
             TurnUIController.currentActivePlayer = activePlayerNumber > 0
                 ? activePlayerNumber
                 : previousPlayerNumber;
+        }
+    }
+
+    private void ApplyBuiltStations(GameState state, int activePlayerNumber)
+    {
+        if (state.BuiltStations == null || stationsByCity.Count == 0) return;
+
+        int previousPlayerNumber = TurnUIController.currentActivePlayer;
+        try
+        {
+            foreach (StationDto station in state.BuiltStations)
+            {
+                if (station == null || string.IsNullOrEmpty(station.CityName)) continue;
+
+                if (!stationsByCity.TryGetValue(station.CityName, out StationClickDetector stationVisual) || stationVisual == null)
+                {
+                    Debug.LogWarning($"[GameUpdateManager] Nie znaleziono miasta dla dworca: {station.CityName}");
+                    continue;
+                }
+
+                if (station.OwnerPlayerIndex < 0 || station.OwnerPlayerIndex >= state.Players.Count)
+                    continue;
+
+                TurnUIController.currentActivePlayer = station.OwnerPlayerIndex + 1;
+                stationVisual.BuildStationVisuals();
+            }
+        }
+        finally
+        {
+            TurnUIController.currentActivePlayer = activePlayerNumber > 0
+                ? activePlayerNumber
+                : previousPlayerNumber;
+        }
+    }
+
+    private void ApplyFaceUpCards(GameState state)
+    {
+        if (state.FaceUpCards == null || faceUpCardSlots == null) return;
+
+        PlayerHandUIController handUI = PlayerHandUIController.instance;
+
+        for (int i = 0; i < faceUpCardSlots.Length; i++)
+        {
+            Image slotImage = faceUpCardSlots[i];
+            if (slotImage == null) continue;
+
+            int colorIndex = i < state.FaceUpCards.Count ? state.FaceUpCards[i] : -1;
+            Sprite cardSprite = colorIndex >= 0
+                ? GetCardSprite((TrainColor)colorIndex, handUI)
+                : null;
+
+            slotImage.sprite = cardSprite;
+            slotImage.enabled = cardSprite != null;
         }
     }
 }

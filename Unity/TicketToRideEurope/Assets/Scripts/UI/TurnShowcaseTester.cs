@@ -23,7 +23,7 @@ public class TurnShowcaseTester : MonoBehaviour
         // Przekazujemy liczbê graczy ORAZ ca³¹ listê imion na start!
         TurnUIController.instance.InitializePlayerList(testTotalPlayers, sampleNames);
 
-        //InvokeRepeating("SimulateNextTurn", 1f, timeBetweenTurns);
+        InvokeRepeating("SimulateNextTurn", 1f, timeBetweenTurns);
     }
 
     void SimulateNextTurn()

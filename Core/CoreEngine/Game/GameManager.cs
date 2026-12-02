@@ -562,14 +562,28 @@ namespace CoreEngine.Game
                     .ToList()
             };
 
+            var keyOccurrences = new Dictionary<string, int>();
+
             for (int i = 0; i < this.Routes.Count; i++)
             {
                 var route = this.Routes[i];
+                string cityA = route.Origin.Name;
+                string cityB = route.Destination.Name;
+
+                string pair = string.CompareOrdinal(cityA, cityB) < 0
+                    ? $"{cityA}_{cityB}"
+                    : $"{cityB}_{cityA}";
+
+                string baseKey = $"{pair}_{route.Color}";
+                int occurrence = keyOccurrences.GetValueOrDefault(baseKey, 0);
+                keyOccurrences[baseKey] = occurrence + 1;
+
                 if (route.IsClaimed && route.ClaimedBy != null)
                 {
                     state.ClaimedRoutes.Add(new ClaimedRouteDto
                     {
                         RouteId = i,
+                        RouteKey = $"{baseKey}_{occurrence}",
                         OwnerPlayerIndex = this.Players.IndexOf(route.ClaimedBy)
                     });
                 }
@@ -583,6 +597,7 @@ namespace CoreEngine.Game
                     state.BuiltStations.Add(new StationDto
                     {
                         CityId = i,
+                        CityName = "City_"+city.Name,
                         OwnerPlayerIndex = this.Players.IndexOf(city.StationOwner)
                     });
                 }

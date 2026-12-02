@@ -3,6 +3,7 @@ using UnityEngine.EventSystems;
 
 public class RouteClickDetector : MonoBehaviour
 {
+    public string routeKey;
     private bool isClaimed = false;
 
     [Header("USTAWIENIA TRASY")]
@@ -50,16 +51,46 @@ public class RouteClickDetector : MonoBehaviour
 
         int activePlayer = TurnUIController.currentActivePlayer > 0 ? TurnUIController.currentActivePlayer : 1;
         int index = Mathf.Clamp(activePlayer - 1, 0, playerWagonSprites.Length - 1);
+        Sprite wagonSprite = playerWagonSprites[index];
+
+        if (wagonSprite == null) return;
 
         SpriteRenderer[] trainCarsRenderers = GetComponentsInChildren<SpriteRenderer>();
         foreach (SpriteRenderer car in trainCarsRenderers)
         {
-            if (car != null && playerWagonSprites != null && playerWagonSprites.Length > index && playerWagonSprites[index] != null)
+            if (car == null) continue;
+
+            // Wy³¹czamy czarn¹ obwódkê segmentu, ¿eby nie dublowaæ grafiki wagonika
+            if (car.gameObject.name == "Border")
             {
-                car.sprite = playerWagonSprites[index];
+                car.enabled = false;
+                continue;
+            }
+
+            if (car.gameObject.name == "Fill")
+            {
+                // Docelowy rozmiar segmentu w jednostkach œwiata przed podmian¹ sprite'a
+                Vector2 oldSize = car.sprite != null ? (Vector2)car.sprite.bounds.size : Vector2.one;
+                float targetWidth = car.transform.localScale.x * oldSize.x;
+                float targetHeight = car.transform.localScale.y * oldSize.y;
+
+                car.sprite = wagonSprite;
                 car.color = Color.white;
+                car.sortingOrder = 10; // rysuj nad ewentualnym napisem "L" (sortingOrder = 6)
+
+                // Dopasowanie skali nowego sprite'a dok³adnie do wymiarów pola segmentu
+                Vector2 newSize = wagonSprite.bounds.size;
+                if (newSize.x > 0f && newSize.y > 0f)
+                {
+                    car.transform.localScale = new Vector3(
+                        targetWidth / newSize.x,
+                        (targetHeight * 1.25f) / newSize.y, // lekki zapas na szerokoœæ wagonika
+                        1f
+                    );
+                }
             }
         }
+
         Debug.Log($"[ROUTE] Claimed by player {activePlayer}!");
     }
 }

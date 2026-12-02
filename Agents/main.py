@@ -242,5 +242,5 @@ def game_loop():
 
 
 if __name__ == "__main__":
-    train_loop()
-    # game_loop()
+    # train_loop()
+    game_loop()

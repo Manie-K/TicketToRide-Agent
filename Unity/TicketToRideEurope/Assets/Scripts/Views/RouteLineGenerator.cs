@@ -10,6 +10,7 @@ using CoreEngine;
 
 public class RouteLineGenerator : MonoBehaviour
 {
+    public Sprite[] playerWagonSprites;
     public Sprite squareSprite;
     public float segmentThickness = 0.15f;
     public float segmentGap = 0.05f;
@@ -39,6 +40,8 @@ public class RouteLineGenerator : MonoBehaviour
             groups[key].Add(route);
         }
 
+        var keyOccurrences = new Dictionary<string, int>();
+
         foreach (var kvp in groups)
         {
             List<RouteData> group = kvp.Value;
@@ -66,6 +69,14 @@ public class RouteLineGenerator : MonoBehaviour
                 float border = route.IsTunnel ? tunnelBorderThickness : borderThickness;
 
                 GameObject routeParent = new GameObject("Route_" + route.Origin.CityName + "_" + route.Destination.CityName + "_" + g);
+                string baseKey = $"{kvp.Key}_{route.Color}";
+                int occurrence = keyOccurrences.TryGetValue(baseKey, out int countSoFar) ? countSoFar : 0;
+                keyOccurrences[baseKey] = occurrence + 1;
+
+                var detector = routeParent.AddComponent<RouteClickDetector>();
+                detector.routeKey = $"{baseKey}_{occurrence}";
+                detector.isTunnel = route.IsTunnel;
+                detector.playerWagonSprites = playerWagonSprites;
                 routeParent.transform.SetParent(transform);
 
                 for (int i = 0; i < count; i++)
@@ -116,6 +127,9 @@ public class RouteLineGenerator : MonoBehaviour
                 }
             }
         }
+#if UNITY_EDITOR
+        UnityEditor.SceneManagement.EditorSceneManager.MarkSceneDirty(gameObject.scene);
+#endif
     }
 
     private RouteData[] LoadAllRoutes()

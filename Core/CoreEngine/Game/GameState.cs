@@ -44,6 +44,7 @@ namespace CoreEngine.Game
     public class ClaimedRouteDto
     {
         public int RouteId { get; set; }
+        public string RouteKey { get; set; } = string.Empty;
         public int OwnerPlayerIndex { get; set; }
     }
 
@@ -51,6 +52,7 @@ namespace CoreEngine.Game
     public class StationDto
     {
         public int CityId { get; set; }
+        public string CityName { get; set; } = string.Empty;
         public int OwnerPlayerIndex { get; set; }
     }
 

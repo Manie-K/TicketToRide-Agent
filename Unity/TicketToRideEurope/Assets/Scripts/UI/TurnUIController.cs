@@ -12,6 +12,18 @@ public class TurnUIController : MonoBehaviour
     [Header("Lista Kafelków Graczy (Wszystkie 5 okienek):")]
     public PlayerUIItem[] allPlayersUI;
 
+    [Header("Stosy biletów dla ka¿dego gracza (indeks 0 = Gracz 1 itd.)")]
+    public PlayerTicketViewer[] playerTicketViewers;
+
+    [Header("Kontroler losowania biletów")]
+    public DrawTicketsController drawTicketsController;
+
+    [Header("Panel szczegó³ów aktywnego gracza (LocalPlayerDetailPanel):")]
+    public TextMeshProUGUI detailPlayerNameText;
+    public TextMeshProUGUI detailCarriagesText;
+    public TextMeshProUGUI detailStationsText;
+    public TextMeshProUGUI detailPointsText;
+
     public static int currentActivePlayer = 1;
 
     void Awake()
@@ -59,6 +71,36 @@ public class TurnUIController : MonoBehaviour
                 }
             }
         }
+
+        int activeIndex = playerNumber - 1;
+        if (drawTicketsController != null && playerTicketViewers != null &&
+            activeIndex >= 0 && activeIndex < playerTicketViewers.Length)
+        {
+            drawTicketsController.playerTicketViewer = playerTicketViewers[activeIndex];
+        }
+
+        if (playerTicketViewers != null)
+        {
+            for (int i = 0; i < playerTicketViewers.Length; i++)
+            {
+                if (playerTicketViewers[i] != null)
+                {
+                    playerTicketViewers[i].gameObject.SetActive(i == activeIndex);
+                }
+            }
+        }
+
+        if (detailPlayerNameText != null)
+        {
+            detailPlayerNameText.text = playerCustomName;
+        }
+
+        if (CoreEngine.Game.GameManager.Instance != null && CoreEngine.Game.GameManager.Instance.CurrentPlayer != null)
+        {
+            var p = CoreEngine.Game.GameManager.Instance.CurrentPlayer;
+            if (detailCarriagesText != null) detailCarriagesText.text = $"Carriages: {p.TrainsRemaining}";
+            if (detailPointsText != null) detailPointsText.text = $"Points: {p.Score}";
+        }
     }
 
     public void UpdatePlayerCarriagesUI(int playerNumber, int currentCarriages)
@@ -76,6 +118,16 @@ public class TurnUIController : MonoBehaviour
         if (index >= 0 && index < allPlayersUI.Length && allPlayersUI[index] != null)
         {
             allPlayersUI[index].SetPlayerPoints(currentPoints);
+        }
+    }
+
+    public void UpdatePlayerTicketsUI(int playerNumber, Sprite newTicketSprite)
+    {
+        int index = playerNumber - 1;
+        if (playerTicketViewers != null && index >= 0 && index < playerTicketViewers.Length &&
+            playerTicketViewers[index] != null && newTicketSprite != null)
+        {
+            playerTicketViewers[index].AddTicketToPlayerStack(newTicketSprite);
         }
     }
 }

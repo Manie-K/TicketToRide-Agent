@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 public class PlayerTicketViewer : MonoBehaviour
 {
-    public Image topTicketImage; // Przeciągnij tutaj komponent Image obiektu TopTicket
+    public Image topTicketImage; 
     private List<Sprite> myTickets = new List<Sprite>();
     private int currentIndex = 0;
 

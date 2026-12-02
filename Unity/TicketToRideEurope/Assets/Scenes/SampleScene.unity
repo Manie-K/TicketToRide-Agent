@@ -399,6 +399,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 814372337}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 151407171}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 12726152}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -452,6 +468,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &12726152 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 12726151}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &16276257
 GameObject:
   m_ObjectHideFlags: 0
@@ -2535,6 +2556,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1444622886}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1540474513}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1210370067}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 55575106}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -2591,6 +2628,11 @@ PrefabInstance:
 --- !u!4 &55575105 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 55575104}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &55575106 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 55575104}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &60073226
@@ -3932,6 +3974,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 356968840}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 144915320}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 88451546}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -3985,6 +4043,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &88451546 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 88451545}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &88600167
 GameObject:
   m_ObjectHideFlags: 0
@@ -8897,6 +8960,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1968079285}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1137842308}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 176828353}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -8950,6 +9029,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &176828353 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 176828352}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &176833400
 GameObject:
   m_ObjectHideFlags: 0
@@ -10873,6 +10957,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 819426648}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1520329533}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 224304813}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -10926,6 +11026,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &224304813 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 224304812}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &225896565
 GameObject:
   m_ObjectHideFlags: 0
@@ -11923,6 +12028,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 819426648}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 724945538}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 249958000}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -11976,6 +12097,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &249958000 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 249957999}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &250338323
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -11984,6 +12110,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 170018276}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1153722290}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 250338324}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -12037,6 +12179,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &250338324 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 250338323}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &252372709
 GameObject:
   m_ObjectHideFlags: 0
@@ -16132,6 +16279,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 539632641}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 665560449}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 344973485}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -16185,6 +16348,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &344973485 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 344973484}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &353646640
 GameObject:
   m_ObjectHideFlags: 0
@@ -16474,6 +16642,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 573360155}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1819146570}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 359346757}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -16527,6 +16711,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &359346757 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 359346756}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &364748893
 GameObject:
   m_ObjectHideFlags: 0
@@ -16929,6 +17118,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 168422610}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1081494105}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 377873759}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -16982,6 +17187,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &377873759 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 377873758}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &379928659
 GameObject:
   m_ObjectHideFlags: 0
@@ -19912,15 +20122,19 @@ PrefabInstance:
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: city1
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 2021122751}
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: city2
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 539632641}
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: points
-      value: 0
+      value: 21
       objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 432733763}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -19977,6 +20191,11 @@ PrefabInstance:
 --- !u!4 &432733762 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 432733761}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &432733763 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 432733761}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &434706481
@@ -20078,6 +20297,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1444622886}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 488030954}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1844078265}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 436976964}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -20134,6 +20369,11 @@ PrefabInstance:
 --- !u!4 &436976963 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 436976962}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &436976964 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 436976962}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &441137816
@@ -26314,6 +26554,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 144915320}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 170018276}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 557604877}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -26367,6 +26623,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &557604877 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 557604876}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &558092964
 GameObject:
   m_ObjectHideFlags: 0
@@ -26590,6 +26851,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 837217154}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1210370067}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 562319524}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -26643,6 +26920,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &562319524 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 562319523}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &564743567 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
@@ -27673,6 +27955,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1081494105}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1729056837}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 581518378}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -27726,6 +28024,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &581518378 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 581518377}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &585116501
 GameObject:
   m_ObjectHideFlags: 0
@@ -34520,6 +34823,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1525740296}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 665560449}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 744547884}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -34573,6 +34892,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &744547884 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 744547883}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &745138142
 GameObject:
   m_ObjectHideFlags: 0
@@ -37790,6 +38114,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1186899670}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 536897304}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 817048273}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -37843,6 +38183,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &817048273 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 817048272}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &818302461
 GameObject:
   m_ObjectHideFlags: 0
@@ -38647,15 +38992,19 @@ PrefabInstance:
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: city1
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 53591995}
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: city2
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 60073226}
     - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: points
-      value: 0
+      value: 21
       objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 824147290}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -38712,6 +39061,11 @@ PrefabInstance:
 --- !u!4 &824147289 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 824147288}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &824147290 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 824147288}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &824445706
@@ -40289,6 +40643,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 724945538}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 303859216}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 857610554}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -40342,6 +40712,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &857610554 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 857610553}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &859798233
 GameObject:
   m_ObjectHideFlags: 0
@@ -40982,6 +41357,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1444622886}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 671742239}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1819146570}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 877888975}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -41038,6 +41429,11 @@ PrefabInstance:
 --- !u!4 &877888974 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 877888973}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &877888975 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 877888973}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &883679436
@@ -42090,6 +42486,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1082326904}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 957753759}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 916099165}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -42143,6 +42555,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &916099165 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 916099164}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &916143970
 GameObject:
   m_ObjectHideFlags: 0
@@ -42796,6 +43213,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 53591995}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 819426648}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 930128587}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -42849,6 +43282,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &930128587 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 930128586}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &932013375
 GameObject:
   m_ObjectHideFlags: 0
@@ -44503,6 +44941,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1274538989}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1525740296}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 963760107}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -44556,6 +45010,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &963760107 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 963760106}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &964083886
 GameObject:
   m_ObjectHideFlags: 0
@@ -48626,6 +49085,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 837217154}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 2048813775}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1041353236}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -48679,6 +49154,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1041353236 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1041353235}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1045817146
 GameObject:
   m_ObjectHideFlags: 0
@@ -51827,6 +52307,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1844078265}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1520329533}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1107830340}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -51880,6 +52376,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1107830340 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1107830339}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1110180164
 GameObject:
   m_ObjectHideFlags: 0
@@ -54266,6 +54767,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1193714438}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 2021122751}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1154791266}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -54319,6 +54836,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1154791266 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1154791265}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1157387843
 GameObject:
   m_ObjectHideFlags: 0
@@ -54418,6 +54940,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1153722290}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1678872221}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1159057651}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -54471,6 +55009,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1159057651 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1159057650}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1160046441
 GameObject:
   m_ObjectHideFlags: 0
@@ -58461,6 +59004,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 60073226}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1186899670}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1273078801}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -58514,6 +59073,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1273078801 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1273078800}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1274538989
 GameObject:
   m_ObjectHideFlags: 0
@@ -59096,6 +59660,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1174656412}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1520329533}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1291310282}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -59149,6 +59729,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1291310282 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1291310281}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1292244071
 GameObject:
   m_ObjectHideFlags: 0
@@ -62469,6 +63054,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1524583109}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1252673057}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1384650506}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -62522,6 +63123,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1384650506 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1384650505}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1386660945
 GameObject:
   m_ObjectHideFlags: 0
@@ -63183,6 +63789,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 60073226}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1136401612}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1395099539}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -63236,6 +63858,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1395099539 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1395099538}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1395933473
 GameObject:
   m_ObjectHideFlags: 0
@@ -67135,6 +67762,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 356968840}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1912410696}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1458656489}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -67188,6 +67831,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1458656489 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1458656488}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1462549796
 GameObject:
   m_ObjectHideFlags: 0
@@ -68217,6 +68865,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 144915320}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 303859216}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1484724251}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -68270,6 +68934,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1484724251 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1484724250}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1485078773
 GameObject:
   m_ObjectHideFlags: 0
@@ -72818,6 +73487,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 837217154}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 151407171}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1598309962}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -72871,6 +73556,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1598309962 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1598309961}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1598607326
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -72879,6 +73569,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1444622886}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 168422610}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1252673057}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1598607328}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -72935,6 +73641,11 @@ PrefabInstance:
 --- !u!4 &1598607327 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1598607326}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &1598607328 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1598607326}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1598654451
@@ -74776,6 +75487,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 168422610}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1309891019}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1634709177}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -74829,6 +75556,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1634709177 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1634709176}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1637564442 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
@@ -76024,6 +76756,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1540474513}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 324303508}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1690872554}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -76077,6 +76825,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1690872554 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1690872553}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1692065502
 GameObject:
   m_ObjectHideFlags: 0
@@ -79046,6 +79799,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1082326904}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1136401612}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1764417215}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -79099,6 +79868,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1764417215 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1764417214}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1765916213
 GameObject:
   m_ObjectHideFlags: 0
@@ -79860,6 +80634,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1193714438}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1525740296}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1779685351}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -79913,6 +80703,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1779685351 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1779685350}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1780297596
 GameObject:
   m_ObjectHideFlags: 0
@@ -80488,6 +81283,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1729056837}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1524583109}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1808032834}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -80541,6 +81352,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1808032834 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1808032833}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1808892269
 GameObject:
   m_ObjectHideFlags: 0
@@ -81146,6 +81962,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1524583109}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 815289412}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1822193568}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -81199,6 +82031,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1822193568 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1822193567}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1822361910
 GameObject:
   m_ObjectHideFlags: 0
@@ -81328,6 +82165,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1309891019}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 324303508}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1824093628}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -81381,6 +82234,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1824093628 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1824093627}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1824917817
 GameObject:
   m_ObjectHideFlags: 0
@@ -81478,6 +82336,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 2048813775}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1678872221}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1829822420}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -81531,6 +82405,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1829822420 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1829822419}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1831404484
 GameObject:
   m_ObjectHideFlags: 0
@@ -82396,6 +83275,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1327935390}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 1039070739}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1849695622}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -82449,6 +83344,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1849695622 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1849695621}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1850290600
 GameObject:
   m_ObjectHideFlags: 0
@@ -88378,6 +89278,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1174656412}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 837217154}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 1963884648}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -88431,6 +89347,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &1963884648 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1963884647}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1964895089
 GameObject:
   m_ObjectHideFlags: 0
@@ -90745,6 +91666,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1129081721}
     m_Modifications:
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city1
+      value: 
+      objectReference: {fileID: 1968079285}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: city2
+      value: 
+      objectReference: {fileID: 573360155}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: points
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: spriteRenderer
+      value: 
+      objectReference: {fileID: 2018431287}
     - target: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_LocalPosition.x
       value: -14.970887
@@ -90798,6 +91735,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+--- !u!212 &2018431287 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 2018431286}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2018883617
 GameObject:
   m_ObjectHideFlags: 0

@@ -2,17 +2,16 @@ using UnityEngine;
 
 public class TicketCardItem : MonoBehaviour
 {
-    [Header("Miasta i punkty (wpisz je tak, jak na grafice z Canvy)")]
-    public string city1;
-    public string city2;
+    [Header("Miasta i punkty")]
+    public GameObject city1;
+    public GameObject city2;
     public int points;
 
-    [Header("Komponent graficzny (SpriteRenderer lub UI Image)")]
+    [Header("Komponent graficzny")]
     public SpriteRenderer spriteRenderer;
-    // public UnityEngine.UI.Image uiImage; // Odkomentuj, jeśli to obiekt UI na Canvasie
 
     // Metoda pomocnicza do ustawiania danych
-    public void Setup(string c1, string c2, int pts, Sprite cardSprite)
+    public void Setup(GameObject c1, GameObject c2, int pts, Sprite cardSprite)
     {
         city1 = c1;
         city2 = c2;

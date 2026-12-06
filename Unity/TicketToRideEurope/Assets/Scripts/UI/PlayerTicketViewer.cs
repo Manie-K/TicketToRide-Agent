@@ -1,27 +1,28 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System.Collections.Generic;
+using TMPro;
 
 public class PlayerTicketViewer : MonoBehaviour
 {
-    public Image topTicketImage; 
-    private List<Sprite> myTickets = new List<Sprite>();
+    public Image topTicketImage;
+    private List<TicketCardItem> myTickets = new List<TicketCardItem>();
     private int currentIndex = 0;
 
-    // Metoda wywoływana przez DrawTicketsController po zatwierdzeniu
-    public void AddTicketToPlayerStack(Sprite newTicketSprite)
+    public void AddTicketToPlayerStack(TicketCardItem newTicket)
     {
-        myTickets.Add(newTicketSprite);
-        currentIndex = myTickets.Count - 1; // Pokaż ostatnio dodany
+        if (newTicket == null) return;
+
+        myTickets.Add(newTicket);
+        currentIndex = myTickets.Count - 1;
         UpdateDisplayedTicket();
     }
 
-    // Metoda podpięta pod przycisk kliknięcia w stos biletów (przeklikiwanie)
     public void OnTicketStackClicked()
     {
         if (myTickets.Count == 0) return;
 
-        currentIndex = (currentIndex + 1) % myTickets.Count; // Przechodzi cyklicznie do następnego biletu
+        currentIndex = (currentIndex + 1) % myTickets.Count;
         UpdateDisplayedTicket();
     }
 
@@ -29,8 +30,13 @@ public class PlayerTicketViewer : MonoBehaviour
     {
         if (topTicketImage != null && myTickets.Count > 0)
         {
-            topTicketImage.sprite = myTickets[currentIndex];
-            topTicketImage.gameObject.SetActive(true);
+            // ZMIANA w linijce 32: Pobieramy grafikę ze SpriteRenderera danego biletu
+            TicketCardItem currentTicket = myTickets[currentIndex];
+            if (currentTicket.spriteRenderer != null)
+            {
+                topTicketImage.sprite = currentTicket.spriteRenderer.sprite;
+                topTicketImage.gameObject.SetActive(true);
+            }
         }
     }
 }

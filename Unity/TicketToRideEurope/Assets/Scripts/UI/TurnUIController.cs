@@ -120,14 +120,13 @@ public class TurnUIController : MonoBehaviour
             allPlayersUI[index].SetPlayerPoints(currentPoints);
         }
     }
-
-    public void UpdatePlayerTicketsUI(int playerNumber, Sprite newTicketSprite)
+    public void UpdatePlayerTicketsUI(int playerNumber, TicketCardItem newTicket)
     {
         int index = playerNumber - 1;
         if (playerTicketViewers != null && index >= 0 && index < playerTicketViewers.Length &&
-            playerTicketViewers[index] != null && newTicketSprite != null)
+            playerTicketViewers[index] != null && newTicket != null)
         {
-            playerTicketViewers[index].AddTicketToPlayerStack(newTicketSprite);
+            playerTicketViewers[index].AddTicketToPlayerStack(newTicket);
         }
     }
 }

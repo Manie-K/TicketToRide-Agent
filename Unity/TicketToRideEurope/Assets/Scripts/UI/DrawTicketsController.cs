@@ -7,62 +7,58 @@ public class DrawTicketsController : MonoBehaviour
     [Header("Główny Panel Popup")]
     public GameObject popupPanel;
 
-    [Header("Wszystkie dostępne grafiki biletów (JPG/Sprite z folderu)")]
-    public List<Sprite> allTicketSprites; // Tutaj możesz przeciągnąć swoje sprite'y z Canvy
+    [Header("Wszystkie dostępne obiekty biletów ze sceny")]
+    public List<TicketCardItem> allTickets;
 
     [Header("Trzy sloty kart na ekranie")]
-    public TicketSlotUI[] ticketSlots; // Przeciągnij tutaj CardSlot_1, 2 i 3
+    public TicketSlotUI[] ticketSlots; 
 
     [Header("Przycisk Zatwierdź")]
     public Button confirmButton;
 
-    // Metoda wywoływana po kliknięciu przycisku "Tickets" na planszy
+    [Header("Referencja do stosu biletów gracza (np. skrypt zarządzający stosem)")]
+    public PlayerTicketViewer playerTicketViewer;
+
+    // Uwaga! Ta funkcja sama odpowiada za losowanie biletów ze stosu - w razie potrzeby należy zmienić.
     public void OpenDrawTicketsPopup()
     {
         if (popupPanel != null)
             popupPanel.SetActive(true);
 
-        // Losujemy 3 unikalne obrazki z puli wszystkich dostępnych biletów
-        if (allTicketSprites == null || allTicketSprites.Count < 3)
+        if (allTickets == null || allTickets.Count < 3)
         {
-            Debug.LogWarning("[BILETY] Za mało grafik biletów na liście w Inspektorze!");
+            Debug.LogWarning("[BILETY] Za mało biletów na liście w Inspektorze!");
             return;
         }
 
-        List<Sprite> pool = new List<Sprite>(allTicketSprites);
+        List<TicketCardItem> pool = new List<TicketCardItem>(allTickets);
         for (int i = 0; i < ticketSlots.Length; i++)
         {
             if (pool.Count == 0) break;
 
             int randomIndex = Random.Range(0, pool.Count);
-            Sprite chosenSprite = pool[randomIndex];
+            TicketCardItem chosenTicket = pool[randomIndex];
             pool.RemoveAt(randomIndex);
 
-            // Wypełniamy slot wylosowaną grafiką (możesz tu też przekazać nazwy miast, jeśli chcesz)
             ticketSlots[i].gameObject.SetActive(true);
-            ticketSlots[i].Setup(chosenSprite, "MiastoA", "MiastoB", 10); // Przykładowe dane
-            ticketSlots[i].SetSelected(false); // Resetujemy zaznaczenie
+            ticketSlots[i].Setup(chosenTicket); 
         }
     }
 
-    [Header("Referencja do stosu biletów gracza (np. skrypt zarządzający stosem)")]
-    public PlayerTicketViewer playerTicketViewer; // Lub referencja do skryptu stosu
-
-    // Metoda wywoływana po kliknięciu przycisku "Confirm"
     public void OnConfirmClicked()
     {
         int selectedCount = 0;
-        List<Sprite> chosenSprites = new List<Sprite>();
+        List<TicketCardItem> chosenTickets = new List<TicketCardItem>();
 
         foreach (var slot in ticketSlots)
         {
             if (slot.gameObject.activeSelf && slot.IsSelected())
             {
                 selectedCount++;
-                // Zbieramy wylosowany sprite z tego slotu
-                if (slot.cardImage != null)
+                TicketCardItem ticket = slot.GetAssignedTicket();
+                if (ticket != null)
                 {
-                    chosenSprites.Add(slot.cardImage.sprite);
+                    chosenTickets.Add(ticket);
                 }
             }
         }
@@ -73,13 +69,11 @@ public class DrawTicketsController : MonoBehaviour
             return;
         }
 
-        // PRZEKAZUJEMY WYBRANE BILETY DO STOSU GRACZA:
-        // (Zakładam, że masz skrypt PlayerTicketViewer lub PlayerTicketStack przypisany na panelu gracza)
         if (playerTicketViewer != null)
         {
-            foreach (var sprite in chosenSprites)
+            foreach (var ticket in chosenTickets)
             {
-                playerTicketViewer.AddTicketToPlayerStack(sprite);
+                playerTicketViewer.AddTicketToPlayerStack(ticket);
             }
         }
 

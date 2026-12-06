@@ -459,6 +459,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 8288426215254106694, guid: 2509ae29bc817bf4db0f601981831576, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (7)
@@ -473,6 +477,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 12726151}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &12726153 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 12726151}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &16276257
 GameObject:
   m_ObjectHideFlags: 0
@@ -2616,6 +2631,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3465286685962602723, guid: 00fda03016711ee4cb42eddf460cc9a7, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (5)
@@ -2635,6 +2654,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 55575104}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &55575107 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 55575104}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &60073226
 GameObject:
   m_ObjectHideFlags: 0
@@ -4034,6 +4064,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4164744761163438241, guid: 556b6113e2faee94885c3424ffc41acc, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (19)
@@ -4048,6 +4082,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 88451545}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &88451547 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 88451545}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &88600167
 GameObject:
   m_ObjectHideFlags: 0
@@ -9020,6 +9065,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 6660783624410144326, guid: a0281a2adfab32848af342050e00459d, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (16)
@@ -9034,6 +9083,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 176828352}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &176828354 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 176828352}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &176833400
 GameObject:
   m_ObjectHideFlags: 0
@@ -11017,6 +11077,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -6270953770400647376, guid: 3434f6d41321438458cb39c3a059cedb, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (13)
@@ -11031,6 +11095,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 224304812}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &224304814 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 224304812}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &225896565
 GameObject:
   m_ObjectHideFlags: 0
@@ -12088,6 +12163,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -1045133410153605164, guid: 4b8983ff362c79046a09d29961ff2ee3, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (25)
@@ -12102,6 +12181,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 249957999}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &249958001 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 249957999}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1001 &250338323
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12170,6 +12260,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 1192843865154028290, guid: 395e51236e5878444a8d782db251cc5c, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (39)
@@ -12184,6 +12278,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 250338323}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &250338325 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 250338323}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &252372709
 GameObject:
   m_ObjectHideFlags: 0
@@ -16339,6 +16444,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3207579745489812468, guid: 9df76318477d21c4289dadc21ae58cd1, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (35)
@@ -16353,6 +16462,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 344973484}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &344973486 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 344973484}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &353646640
 GameObject:
   m_ObjectHideFlags: 0
@@ -16702,6 +16822,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -2966200626249415253, guid: 567c58d627123434aabfe31fd54adbaa, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (10)
@@ -16716,6 +16840,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 359346756}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &359346758 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 359346756}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &364748893
 GameObject:
   m_ObjectHideFlags: 0
@@ -17178,6 +17313,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -8038976213705442086, guid: ee9b5e64865f9a44c85b965b4763090c, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (29)
@@ -17192,6 +17331,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 377873758}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &377873760 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 377873758}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &379928659
 GameObject:
   m_ObjectHideFlags: 0
@@ -20179,6 +20329,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 6937817954938267909, guid: f26b2a37acf552844b9a5643d8e64612, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (1)
@@ -20198,6 +20352,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 432733761}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &432733764 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 432733761}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &434706481
 GameObject:
   m_ObjectHideFlags: 0
@@ -20357,6 +20522,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -6470460504253458178, guid: ab662f0ab7a60e54bba77f00a108c200, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (2)
@@ -20376,6 +20545,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 436976962}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &436976965 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 436976962}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &441137816
 GameObject:
   m_ObjectHideFlags: 0
@@ -26614,6 +26794,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -30749221642623036, guid: 749c8a52f43f3d746838f08a50aefa56, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (30)
@@ -26628,6 +26812,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 557604876}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &557604878 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 557604876}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &558092964
 GameObject:
   m_ObjectHideFlags: 0
@@ -26911,6 +27106,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -6470460504253458178, guid: 0858949f72a45924697bfb9ec08e3e7d, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (2)
@@ -26925,6 +27124,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 562319523}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &562319525 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 562319523}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!4 &564743567 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
@@ -27774,10 +27984,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TicketSlotUI
   cardImage: {fileID: 579654088}
   selectionBorder: {fileID: 1796075531}
-  cardSprite: {fileID: 0}
-  city1: 
-  city2: 
-  points: 0
 --- !u!114 &579654087
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -28015,6 +28221,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 7680820834086852892, guid: c8682c457fef43942a532a90290199bf, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (15)
@@ -28029,6 +28239,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 581518377}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &581518379 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 581518377}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &585116501
 GameObject:
   m_ObjectHideFlags: 0
@@ -32110,53 +32331,53 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawTicketsController
   popupPanel: {fileID: 682652314}
-  allTicketSprites:
-  - {fileID: -855298285791758126, guid: fb8d725c05e3ba7468930bf9d5d2f1a3, type: 3}
-  - {fileID: 6937817954938267909, guid: 58b5473137e94bb4cafe25e8b1c4cf09, type: 3}
-  - {fileID: -6470460504253458178, guid: 0858949f72a45924697bfb9ec08e3e7d, type: 3}
-  - {fileID: -4178046375966092550, guid: d65403dd42ab66e41a38c759ca02f136, type: 3}
-  - {fileID: 4130640169021434097, guid: 8c961fcf74d6ac34195233e09b8a6579, type: 3}
-  - {fileID: 3465286685962602723, guid: 2db40368431c03c4896c355d2e2cb9d9, type: 3}
-  - {fileID: 7028616704906629411, guid: c566aeb36cc231949896059ca3bb57a6, type: 3}
-  - {fileID: 8288426215254106694, guid: 2509ae29bc817bf4db0f601981831576, type: 3}
-  - {fileID: 4113829005332862926, guid: e23290e1edcb6b54c96d2aedfb4459b7, type: 3}
-  - {fileID: -5099292496197868168, guid: 19f68cf6bc9fa5543a557258c84b7be6, type: 3}
-  - {fileID: -2966200626249415253, guid: 567c58d627123434aabfe31fd54adbaa, type: 3}
-  - {fileID: -1540426309290004842, guid: 3d1685bdf1e11d24db4c008be9deb11f, type: 3}
-  - {fileID: 8389134475083476877, guid: a1949808cc92b0e4b860ac9c6a3d488c, type: 3}
-  - {fileID: -6270953770400647376, guid: 3434f6d41321438458cb39c3a059cedb, type: 3}
-  - {fileID: 4349915267927364619, guid: 6b626a087434c634081248aa2f82a746, type: 3}
-  - {fileID: 7680820834086852892, guid: c8682c457fef43942a532a90290199bf, type: 3}
-  - {fileID: 6660783624410144326, guid: a0281a2adfab32848af342050e00459d, type: 3}
-  - {fileID: 2960402581040015946, guid: 9c7f96c203fd958448d951653daba7cd, type: 3}
-  - {fileID: 7157561037332017152, guid: 1ba87eff0e29a2644b81ccd671f56f89, type: 3}
-  - {fileID: 4164744761163438241, guid: 556b6113e2faee94885c3424ffc41acc, type: 3}
-  - {fileID: -5750353039905602045, guid: e7afca4d502ddd24f9ea5a6fce20524d, type: 3}
-  - {fileID: -7371509505491802261, guid: fe197172f8cb4624fa7854fd45f02622, type: 3}
-  - {fileID: 2720535173406242035, guid: 29b2b29b9b28b054f802be2186e8865b, type: 3}
-  - {fileID: 8102358098348255977, guid: 45c448d97d677814692fa7d9d054ec58, type: 3}
-  - {fileID: 6894999169920593895, guid: 019787b710451894984408195ab977bb, type: 3}
-  - {fileID: -1045133410153605164, guid: 4b8983ff362c79046a09d29961ff2ee3, type: 3}
-  - {fileID: -5622901713081898559, guid: 5185fa7233e1fcf4fbb7c1a208c0f2ee, type: 3}
-  - {fileID: -796155573255488767, guid: 4c80949d78f8ecd4a97410a3995f8f2b, type: 3}
-  - {fileID: 5181654206020448988, guid: e778bf29f149c884aa8339775c484481, type: 3}
-  - {fileID: -8038976213705442086, guid: ee9b5e64865f9a44c85b965b4763090c, type: 3}
-  - {fileID: -30749221642623036, guid: 749c8a52f43f3d746838f08a50aefa56, type: 3}
-  - {fileID: 5272401415994956661, guid: ffd24b30caa2d2e41a0ebc0fb2ca0d89, type: 3}
-  - {fileID: -4093987921198194536, guid: 055ab9c07e3aaff459ef25f66ee1fc53, type: 3}
-  - {fileID: 3620510468529025383, guid: e48528ddcfcdbc14a836f19161b4a00e, type: 3}
-  - {fileID: -164082725380277428, guid: a874aa196e82de84fa2f67f18debe098, type: 3}
-  - {fileID: 3207579745489812468, guid: 9df76318477d21c4289dadc21ae58cd1, type: 3}
-  - {fileID: -8712778243190278716, guid: f37439c1cbc6a1941813e742fe4cd340, type: 3}
-  - {fileID: -2014771838305702419, guid: dd40bdbb25ca03b4bb4b6dd1fe77d566, type: 3}
-  - {fileID: -3180619178420385107, guid: aa4b6c91c2d48e2479e92b30bddb57d3, type: 3}
-  - {fileID: 1192843865154028290, guid: 395e51236e5878444a8d782db251cc5c, type: 3}
-  - {fileID: -855298285791758126, guid: 02a80703f22883a41a43d4f0714e792f, type: 3}
-  - {fileID: 6937817954938267909, guid: f26b2a37acf552844b9a5643d8e64612, type: 3}
-  - {fileID: -6470460504253458178, guid: ab662f0ab7a60e54bba77f00a108c200, type: 3}
-  - {fileID: -4178046375966092550, guid: a4d7922f6134e784bbb7fec3b5e9b1cd, type: 3}
-  - {fileID: 4130640169021434097, guid: 2bca96f184caf344a9b1ef8d3bcf5a19, type: 3}
-  - {fileID: 3465286685962602723, guid: 00fda03016711ee4cb42eddf460cc9a7, type: 3}
+  allTickets:
+  - {fileID: 824147291}
+  - {fileID: 432733764}
+  - {fileID: 436976965}
+  - {fileID: 1598607329}
+  - {fileID: 877888976}
+  - {fileID: 55575107}
+  - {fileID: 1779685352}
+  - {fileID: 1764417216}
+  - {fileID: 562319525}
+  - {fileID: 1395099540}
+  - {fileID: 1107830341}
+  - {fileID: 1808032835}
+  - {fileID: 1291310283}
+  - {fileID: 12726153}
+  - {fileID: 817048274}
+  - {fileID: 1824093629}
+  - {fileID: 359346758}
+  - {fileID: 1041353237}
+  - {fileID: 1458656490}
+  - {fileID: 224304814}
+  - {fileID: 744547885}
+  - {fileID: 581518379}
+  - {fileID: 176828354}
+  - {fileID: 1690872555}
+  - {fileID: 2018431288}
+  - {fileID: 88451547}
+  - {fileID: 1849695623}
+  - {fileID: 1634709178}
+  - {fileID: 1598309963}
+  - {fileID: 1829822421}
+  - {fileID: 1822193569}
+  - {fileID: 249958001}
+  - {fileID: 930128588}
+  - {fileID: 1963884649}
+  - {fileID: 916099166}
+  - {fileID: 377873760}
+  - {fileID: 557604878}
+  - {fileID: 857610555}
+  - {fileID: 1484724252}
+  - {fileID: 963760108}
+  - {fileID: 1384650507}
+  - {fileID: 344973486}
+  - {fileID: 1154791267}
+  - {fileID: 1159057652}
+  - {fileID: 1273078802}
+  - {fileID: 250338325}
   ticketSlots:
   - {fileID: 1073453467}
   - {fileID: 579654086}
@@ -34883,6 +35104,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4349915267927364619, guid: 6b626a087434c634081248aa2f82a746, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (14)
@@ -34897,6 +35122,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 744547883}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &744547885 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 744547883}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &745138142
 GameObject:
   m_ObjectHideFlags: 0
@@ -37128,6 +37364,17 @@ MonoBehaviour:
   - {fileID: 1278910118}
   - {fileID: 1074400024}
   - {fileID: 1231490626}
+  playerTicketViewers:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  drawTicketsController: {fileID: 682652318}
+  detailPlayerNameText: {fileID: 0}
+  detailCarriagesText: {fileID: 0}
+  detailStationsText: {fileID: 0}
+  detailPointsText: {fileID: 0}
 --- !u!1 &802693082
 GameObject:
   m_ObjectHideFlags: 0
@@ -38174,6 +38421,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4113829005332862926, guid: e23290e1edcb6b54c96d2aedfb4459b7, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (8)
@@ -38188,6 +38439,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 817048272}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &817048274 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 817048272}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &818302461
 GameObject:
   m_ObjectHideFlags: 0
@@ -39049,9 +39311,17 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -855298285791758126, guid: 02a80703f22883a41a43d4f0714e792f, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket
+      objectReference: {fileID: 0}
+    - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -39068,6 +39338,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 824147288}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &824147291 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 824147288}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &824445706
 GameObject:
   m_ObjectHideFlags: 0
@@ -40703,6 +40984,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 5272401415994956661, guid: ffd24b30caa2d2e41a0ebc0fb2ca0d89, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (31)
@@ -40717,6 +41002,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 857610553}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &857610555 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 857610553}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &859798233
 GameObject:
   m_ObjectHideFlags: 0
@@ -41417,6 +41713,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4130640169021434097, guid: 2bca96f184caf344a9b1ef8d3bcf5a19, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (4)
@@ -41436,6 +41736,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 877888973}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &877888976 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 877888973}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &883679436
 GameObject:
   m_ObjectHideFlags: 0
@@ -42546,6 +42857,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 5181654206020448988, guid: e778bf29f149c884aa8339775c484481, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (28)
@@ -42560,6 +42875,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 916099164}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &916099166 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 916099164}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &916143970
 GameObject:
   m_ObjectHideFlags: 0
@@ -43273,6 +43599,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -5622901713081898559, guid: 5185fa7233e1fcf4fbb7c1a208c0f2ee, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (26)
@@ -43287,6 +43617,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 930128586}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &930128588 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 930128586}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &932013375
 GameObject:
   m_ObjectHideFlags: 0
@@ -45001,6 +45342,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3620510468529025383, guid: e48528ddcfcdbc14a836f19161b4a00e, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (33)
@@ -45015,6 +45360,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 963760106}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &963760108 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 963760106}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &964083886
 GameObject:
   m_ObjectHideFlags: 0
@@ -49145,6 +49501,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -1540426309290004842, guid: 3d1685bdf1e11d24db4c008be9deb11f, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (11)
@@ -49159,6 +49519,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1041353235}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1041353237 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1041353235}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1045817146
 GameObject:
   m_ObjectHideFlags: 0
@@ -50256,10 +50627,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TicketSlotUI
   cardImage: {fileID: 1073453468}
   selectionBorder: {fileID: 1455173534}
-  cardSprite: {fileID: 0}
-  city1: 
-  city2: 
-  points: 0
 --- !u!114 &1073453468
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -52367,6 +52734,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 4130640169021434097, guid: 8c961fcf74d6ac34195233e09b8a6579, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (4)
@@ -52381,6 +52752,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1107830339}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1107830341 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1107830339}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1110180164
 GameObject:
   m_ObjectHideFlags: 0
@@ -54827,6 +55209,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -8712778243190278716, guid: f37439c1cbc6a1941813e742fe4cd340, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (36)
@@ -54841,6 +55227,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1154791265}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1154791267 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1154791265}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1157387843
 GameObject:
   m_ObjectHideFlags: 0
@@ -55000,6 +55397,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -2014771838305702419, guid: dd40bdbb25ca03b4bb4b6dd1fe77d566, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (37)
@@ -55014,6 +55415,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1159057650}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1159057652 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1159057650}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1160046441
 GameObject:
   m_ObjectHideFlags: 0
@@ -59064,6 +59476,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -3180619178420385107, guid: aa4b6c91c2d48e2479e92b30bddb57d3, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (38)
@@ -59078,6 +59494,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1273078800}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1273078802 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1273078800}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1274538989
 GameObject:
   m_ObjectHideFlags: 0
@@ -59720,6 +60147,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 7028616704906629411, guid: c566aeb36cc231949896059ca3bb57a6, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (6)
@@ -59734,6 +60165,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1291310281}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1291310283 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1291310281}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1292244071
 GameObject:
   m_ObjectHideFlags: 0
@@ -61022,10 +61464,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TicketSlotUI
   cardImage: {fileID: 1326675513}
   selectionBorder: {fileID: 1615937508}
-  cardSprite: {fileID: 0}
-  city1: 
-  city2: 
-  points: 0
 --- !u!114 &1326675512
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -63114,6 +63552,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -164082725380277428, guid: a874aa196e82de84fa2f67f18debe098, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (34)
@@ -63128,6 +63570,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1384650505}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1384650507 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1384650505}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1386660945
 GameObject:
   m_ObjectHideFlags: 0
@@ -63849,6 +64302,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4178046375966092550, guid: d65403dd42ab66e41a38c759ca02f136, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (3)
@@ -63863,6 +64320,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1395099538}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1395099540 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1395099538}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1395933473
 GameObject:
   m_ObjectHideFlags: 0
@@ -67822,6 +68290,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 8389134475083476877, guid: a1949808cc92b0e4b860ac9c6a3d488c, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (12)
@@ -67836,6 +68308,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1458656488}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1458656490 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1458656488}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1462549796
 GameObject:
   m_ObjectHideFlags: 0
@@ -68925,6 +69408,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4093987921198194536, guid: 055ab9c07e3aaff459ef25f66ee1fc53, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (32)
@@ -68939,6 +69426,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1484724250}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1484724252 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1484724250}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1485078773
 GameObject:
   m_ObjectHideFlags: 0
@@ -73547,6 +74045,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 2720535173406242035, guid: 29b2b29b9b28b054f802be2186e8865b, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (22)
@@ -73561,6 +74063,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1598309961}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1598309963 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1598309961}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1001 &1598607326
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -73629,6 +74142,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -4178046375966092550, guid: a4d7922f6134e784bbb7fec3b5e9b1cd, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (3)
@@ -73648,6 +74165,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1598607326}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1598607329 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1598607326}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1598654451
 GameObject:
   m_ObjectHideFlags: 0
@@ -75547,6 +76075,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -7371509505491802261, guid: fe197172f8cb4624fa7854fd45f02622, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (21)
@@ -75561,6 +76093,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1634709176}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1634709178 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1634709176}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!4 &1637564442 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2812368736634735112, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
@@ -76816,6 +77359,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 2960402581040015946, guid: 9c7f96c203fd958448d951653daba7cd, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (17)
@@ -76830,6 +77377,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1690872553}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1690872555 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1690872553}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1692065502
 GameObject:
   m_ObjectHideFlags: 0
@@ -79859,6 +80417,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 6937817954938267909, guid: 58b5473137e94bb4cafe25e8b1c4cf09, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (1)
@@ -79873,6 +80435,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1764417214}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1764417216 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1764417214}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1765916213
 GameObject:
   m_ObjectHideFlags: 0
@@ -80694,6 +81267,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -855298285791758126, guid: fb8d725c05e3ba7468930bf9d5d2f1a3, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket
@@ -80708,6 +81285,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1779685350}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1779685352 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1779685350}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1780297596
 GameObject:
   m_ObjectHideFlags: 0
@@ -81343,6 +81931,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3465286685962602723, guid: 2db40368431c03c4896c355d2e2cb9d9, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (5)
@@ -81357,6 +81949,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1808032833}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1808032835 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1808032833}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1808892269
 GameObject:
   m_ObjectHideFlags: 0
@@ -82022,6 +82625,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 6894999169920593895, guid: 019787b710451894984408195ab977bb, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (24)
@@ -82036,6 +82643,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1822193567}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1822193569 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1822193567}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1822361910
 GameObject:
   m_ObjectHideFlags: 0
@@ -82225,6 +82843,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -5099292496197868168, guid: 19f68cf6bc9fa5543a557258c84b7be6, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (9)
@@ -82239,6 +82861,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1824093627}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1824093629 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1824093627}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1824917817
 GameObject:
   m_ObjectHideFlags: 0
@@ -82396,6 +83029,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 8102358098348255977, guid: 45c448d97d677814692fa7d9d054ec58, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (23)
@@ -82410,6 +83047,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1829822419}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1829822421 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1829822419}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1831404484
 GameObject:
   m_ObjectHideFlags: 0
@@ -83335,6 +83983,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -5750353039905602045, guid: e7afca4d502ddd24f9ea5a6fce20524d, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (20)
@@ -83349,6 +84001,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1849695621}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1849695623 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1849695621}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1850290600
 GameObject:
   m_ObjectHideFlags: 0
@@ -89338,6 +90001,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -796155573255488767, guid: 4c80949d78f8ecd4a97410a3995f8f2b, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (27)
@@ -89352,6 +90019,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 1963884647}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1963884649 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 1963884647}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &1964895089
 GameObject:
   m_ObjectHideFlags: 0
@@ -91726,6 +92404,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 7157561037332017152, guid: 1ba87eff0e29a2644b81ccd671f56f89, type: 3}
+    - target: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8302120242743468588, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
       propertyPath: m_Name
       value: Ticket (18)
@@ -91740,6 +92422,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 8037163031650987630, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
   m_PrefabInstance: {fileID: 2018431286}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &2018431288 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2677733013957045744, guid: b0b4323159f509343902ae70f7245aeb, type: 3}
+  m_PrefabInstance: {fileID: 2018431286}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e461dd1db19b3f24bb4aec66c8728dad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TicketCardItem
 --- !u!1 &2018883617
 GameObject:
   m_ObjectHideFlags: 0

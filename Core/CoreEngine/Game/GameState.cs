@@ -62,6 +62,8 @@ namespace CoreEngine.Game
         public int TicketId { get; set; }
         public int FromCityId { get; set; }
         public int ToCityId { get; set; }
+        public string FromCityName { get; set; } = string.Empty;
+        public string ToCityName { get; set; } = string.Empty;
         public int Points { get; set; }
         public bool IsCompleted { get; set; }
     }

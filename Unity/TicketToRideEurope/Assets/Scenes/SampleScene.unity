@@ -37365,11 +37365,11 @@ MonoBehaviour:
   - {fileID: 1074400024}
   - {fileID: 1231490626}
   playerTicketViewers:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1770878642}
+  - {fileID: 1770878642}
+  - {fileID: 1770878642}
+  - {fileID: 1770878642}
+  - {fileID: 1770878642}
   drawTicketsController: {fileID: 682652318}
   detailPlayerNameText: {fileID: 0}
   detailCarriagesText: {fileID: 0}

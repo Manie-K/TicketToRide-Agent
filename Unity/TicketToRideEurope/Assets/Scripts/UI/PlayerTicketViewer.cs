@@ -1,13 +1,44 @@
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
-using System.Collections.Generic;
-using TMPro;
 
 public class PlayerTicketViewer : MonoBehaviour
 {
     public Image topTicketImage;
     private List<TicketCardItem> myTickets = new List<TicketCardItem>();
     private int currentIndex = 0;
+
+    public void SyncTickets(List<TicketCardItem> newTickets)
+    {
+        if (newTickets == null || newTickets.Count == 0)
+        {
+            myTickets.Clear();
+            currentIndex = 0;
+            if (topTicketImage != null)
+            {
+                topTicketImage.gameObject.SetActive(false);
+            }
+            return;
+        }
+
+        if (myTickets.SequenceEqual(newTickets))
+        {
+            if (topTicketImage != null && !topTicketImage.gameObject.activeSelf)
+            {
+                UpdateDisplayedTicket();
+            }
+            return;
+        }
+
+        bool addedNew = newTickets.Count > myTickets.Count;
+        myTickets = new List<TicketCardItem>(newTickets);
+        currentIndex = addedNew
+            ? myTickets.Count - 1
+            : Mathf.Clamp(currentIndex, 0, myTickets.Count - 1);
+
+        UpdateDisplayedTicket();
+    }
 
     public void AddTicketToPlayerStack(TicketCardItem newTicket)
     {
@@ -30,9 +61,8 @@ public class PlayerTicketViewer : MonoBehaviour
     {
         if (topTicketImage != null && myTickets.Count > 0)
         {
-            // ZMIANA w linijce 32: Pobieramy grafikę ze SpriteRenderera danego biletu
             TicketCardItem currentTicket = myTickets[currentIndex];
-            if (currentTicket.spriteRenderer != null)
+            if (currentTicket != null && currentTicket.spriteRenderer != null)
             {
                 topTicketImage.sprite = currentTicket.spriteRenderer.sprite;
                 topTicketImage.gameObject.SetActive(true);

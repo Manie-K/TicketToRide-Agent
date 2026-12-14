@@ -629,6 +629,8 @@ namespace CoreEngine.Game
                         TicketId = idx,
                         FromCityId = this.Cities.IndexOf(t.Origin),
                         ToCityId = this.Cities.IndexOf(t.Destination),
+                        FromCityName = t.Origin.Name,
+                        ToCityName = t.Destination.Name,
                         Points = t.Points,          
                         IsCompleted = false
                     }).ToList()

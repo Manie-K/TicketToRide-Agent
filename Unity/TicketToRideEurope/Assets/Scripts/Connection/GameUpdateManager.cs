@@ -9,6 +9,7 @@ using CoreEngine;
 using CoreEngine.Game;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class GameUpdateManager : MonoBehaviour
 {
@@ -20,6 +21,10 @@ public class GameUpdateManager : MonoBehaviour
     private readonly Dictionary<string, TicketCardItem> ticketsByKey = new();
     [SerializeField] private CardSpriteMapping[] cardSprites;
     [SerializeField] private Image[] faceUpCardSlots;
+
+    [Header("Liczniki talii (CardsPanel)")]
+    [SerializeField] private TextMeshProUGUI trainDeckSizeText;
+    [SerializeField] private TextMeshProUGUI ticketDeckSizeText;
 
     private readonly int[] displayedHandCounts = new int[Enum.GetValues(typeof(TrainColor)).Length];
     private int displayedHandPlayerIndex = -1;
@@ -177,6 +182,7 @@ public class GameUpdateManager : MonoBehaviour
         ApplyClaimedRoutes(state, currentPlayerNumber);
         ApplyBuiltStations(state, currentPlayerNumber);
         ApplyFaceUpCards(state);
+        ApplyDeckCounts(state);
     }
 
     private void ApplyCurrentPlayerHand(PlayerStateDto player)
@@ -400,6 +406,19 @@ public class GameUpdateManager : MonoBehaviour
             else if (char.IsLetterOrDigit(lower)) sb.Append(lower);
         }
         return sb.ToString();
+    }
+
+    private void ApplyDeckCounts(GameState state)
+    {
+        if (trainDeckSizeText != null)
+        {
+            trainDeckSizeText.text = state.TrainCardDeckCount.ToString();
+        }
+
+        if (ticketDeckSizeText != null)
+        {
+            ticketDeckSizeText.text = state.TicketDeckCount.ToString();
+        }
     }
 
 }

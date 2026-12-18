@@ -47615,6 +47615,8 @@ MonoBehaviour:
   - {fileID: 1927771653}
   - {fileID: 285287444}
   - {fileID: 519441578}
+  trainDeckSizeText: {fileID: 171989613}
+  ticketDeckSizeText: {fileID: 799845473}
 --- !u!1 &1010413834
 GameObject:
   m_ObjectHideFlags: 0

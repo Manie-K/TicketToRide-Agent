@@ -9,6 +9,7 @@ using CoreEngine;
 using CoreEngine.Game;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class GameUpdateManager : MonoBehaviour
 {
@@ -17,8 +18,13 @@ public class GameUpdateManager : MonoBehaviour
 
     private readonly Dictionary<string, RouteClickDetector> routesByKey = new();
     private readonly Dictionary<string, StationClickDetector> stationsByCity = new(StringComparer.OrdinalIgnoreCase);
+    private readonly Dictionary<string, TicketCardItem> ticketsByKey = new();
     [SerializeField] private CardSpriteMapping[] cardSprites;
     [SerializeField] private Image[] faceUpCardSlots;
+
+    [Header("Liczniki talii (CardsPanel)")]
+    [SerializeField] private TextMeshProUGUI trainDeckSizeText;
+    [SerializeField] private TextMeshProUGUI ticketDeckSizeText;
 
     private readonly int[] displayedHandCounts = new int[Enum.GetValues(typeof(TrainColor)).Length];
     private int displayedHandPlayerIndex = -1;
@@ -32,6 +38,7 @@ public class GameUpdateManager : MonoBehaviour
                 routesByKey[route.routeKey] = route;
             }
         }
+        Debug.Log($"[GameUpdateManager] Załadowano {routesByKey.Count} tras.");
 
         foreach (StationClickDetector station in FindObjectsByType<StationClickDetector>(FindObjectsSortMode.None))
         {
@@ -43,7 +50,22 @@ public class GameUpdateManager : MonoBehaviour
             if (!string.IsNullOrEmpty(cityName))
                 stationsByCity[cityName] = station;
         }
-        Debug.Log($"[GameUpdateManager] Załadowano {routesByKey.Count} tras.");
+
+        foreach (TicketCardItem ticketItem in FindObjectsByType<TicketCardItem>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+        {
+            if (ticketItem == null || ticketItem.city1 == null || ticketItem.city2 == null)
+                continue;
+
+            string city1Name = StripCityPrefix(ticketItem.city1.name);
+            string city2Name = StripCityPrefix(ticketItem.city2.name);
+
+            string key = BuildTicketKey(city1Name, city2Name);
+            if (!string.IsNullOrEmpty(key))
+            {
+                ticketsByKey[key] = ticketItem;
+            }
+        }
+        Debug.Log($"[GameUpdateManager] Załadowano {ticketsByKey.Count} biletów ze sceny.");
     }
 
     [Serializable]
@@ -153,11 +175,14 @@ public class GameUpdateManager : MonoBehaviour
             }
 
             ApplyCurrentPlayerHand(currentPlayer);
+            ApplyPlayerTickets(currentPlayer);
+
         }
 
         ApplyClaimedRoutes(state, currentPlayerNumber);
         ApplyBuiltStations(state, currentPlayerNumber);
         ApplyFaceUpCards(state);
+        ApplyDeckCounts(state);
     }
 
     private void ApplyCurrentPlayerHand(PlayerStateDto player)
@@ -322,4 +347,78 @@ public class GameUpdateManager : MonoBehaviour
             slotImage.enabled = cardSprite != null;
         }
     }
+
+    private void ApplyPlayerTickets(PlayerStateDto player)
+    {
+        if (TurnUIController.instance == null) return;
+
+        var playerTickets = new List<TicketCardItem>();
+        if (player.Tickets != null)
+        {
+            foreach (TicketDto ticket in player.Tickets)
+            {
+                if (ticket == null) continue;
+
+                string key = BuildTicketKey(ticket.FromCityName, ticket.ToCityName);
+                if (ticketsByKey.TryGetValue(key, out TicketCardItem item) && item != null)
+                {
+                    playerTickets.Add(item);
+                }
+                else
+                {
+                    Debug.LogWarning($"[GameUpdateManager] Nie znaleziono obiektu biletu dla: {ticket.FromCityName} - {ticket.ToCityName}");
+                }
+            }
+        }
+
+        TurnUIController.instance.SyncPlayerTicketsUI(player.PlayerIndex + 1, playerTickets);
+    }
+
+    private static string StripCityPrefix(string rawName)
+    {
+        string clean = rawName.Trim();
+        if (clean.StartsWith("City_", StringComparison.OrdinalIgnoreCase))
+            clean = clean.Substring("City_".Length);
+        return clean;
+    }
+
+    private static string BuildTicketKey(string cityA, string cityB)
+    {
+        string a = NormalizeCityName(cityA);
+        string b = NormalizeCityName(cityB);
+        return string.CompareOrdinal(a, b) < 0 ? $"{a}_{b}" : $"{b}_{a}";
+    }
+
+    private static string NormalizeCityName(string name)
+    {
+        if (string.IsNullOrWhiteSpace(name)) return string.Empty;
+
+        string decomposed = name.Trim().Normalize(NormalizationForm.FormD);
+        var sb = new StringBuilder(decomposed.Length);
+        foreach (char c in decomposed)
+        {
+            var category = System.Globalization.CharUnicodeInfo.GetUnicodeCategory(c);
+            if (category == System.Globalization.UnicodeCategory.NonSpacingMark) continue;
+
+            char lower = char.ToLowerInvariant(c);
+            if (lower == 'ø') sb.Append('o');
+            else if (lower == 'ł') sb.Append('l');
+            else if (char.IsLetterOrDigit(lower)) sb.Append(lower);
+        }
+        return sb.ToString();
+    }
+
+    private void ApplyDeckCounts(GameState state)
+    {
+        if (trainDeckSizeText != null)
+        {
+            trainDeckSizeText.text = state.TrainCardDeckCount.ToString();
+        }
+
+        if (ticketDeckSizeText != null)
+        {
+            ticketDeckSizeText.text = state.TicketDeckCount.ToString();
+        }
+    }
+
 }

@@ -1,27 +1,59 @@
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using UnityEngine.UI;
-using System.Collections.Generic;
 
 public class PlayerTicketViewer : MonoBehaviour
 {
-    public Image topTicketImage; 
-    private List<Sprite> myTickets = new List<Sprite>();
+    public Image topTicketImage;
+    private List<TicketCardItem> myTickets = new List<TicketCardItem>();
     private int currentIndex = 0;
 
-    // Metoda wywoływana przez DrawTicketsController po zatwierdzeniu
-    public void AddTicketToPlayerStack(Sprite newTicketSprite)
+    public void SyncTickets(List<TicketCardItem> newTickets)
     {
-        myTickets.Add(newTicketSprite);
-        currentIndex = myTickets.Count - 1; // Pokaż ostatnio dodany
+        if (newTickets == null || newTickets.Count == 0)
+        {
+            myTickets.Clear();
+            currentIndex = 0;
+            if (topTicketImage != null)
+            {
+                topTicketImage.gameObject.SetActive(false);
+            }
+            return;
+        }
+
+        if (myTickets.SequenceEqual(newTickets))
+        {
+            if (topTicketImage != null && !topTicketImage.gameObject.activeSelf)
+            {
+                UpdateDisplayedTicket();
+            }
+            return;
+        }
+
+        bool addedNew = newTickets.Count > myTickets.Count;
+        myTickets = new List<TicketCardItem>(newTickets);
+        currentIndex = addedNew
+            ? myTickets.Count - 1
+            : Mathf.Clamp(currentIndex, 0, myTickets.Count - 1);
+
         UpdateDisplayedTicket();
     }
 
-    // Metoda podpięta pod przycisk kliknięcia w stos biletów (przeklikiwanie)
+    public void AddTicketToPlayerStack(TicketCardItem newTicket)
+    {
+        if (newTicket == null) return;
+
+        myTickets.Add(newTicket);
+        currentIndex = myTickets.Count - 1;
+        UpdateDisplayedTicket();
+    }
+
     public void OnTicketStackClicked()
     {
         if (myTickets.Count == 0) return;
 
-        currentIndex = (currentIndex + 1) % myTickets.Count; // Przechodzi cyklicznie do następnego biletu
+        currentIndex = (currentIndex + 1) % myTickets.Count;
         UpdateDisplayedTicket();
     }
 
@@ -29,8 +61,12 @@ public class PlayerTicketViewer : MonoBehaviour
     {
         if (topTicketImage != null && myTickets.Count > 0)
         {
-            topTicketImage.sprite = myTickets[currentIndex];
-            topTicketImage.gameObject.SetActive(true);
+            TicketCardItem currentTicket = myTickets[currentIndex];
+            if (currentTicket != null && currentTicket.spriteRenderer != null)
+            {
+                topTicketImage.sprite = currentTicket.spriteRenderer.sprite;
+                topTicketImage.gameObject.SetActive(true);
+            }
         }
     }
 }

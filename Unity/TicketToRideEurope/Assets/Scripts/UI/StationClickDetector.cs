@@ -145,7 +145,7 @@ public class StationClickDetector : MonoBehaviour
 
 
 
-// Poprzednia wersja
+//Poprzednia wersja
 
 //using UnityEngine;
 

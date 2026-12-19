@@ -1,55 +1,48 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 public class TicketSlotUI : MonoBehaviour
 {
-    [Header("Komponent Image karty")]
     public Image cardImage;
-
-    [Header("Ramka zaznaczenia (np. zielona ramka lub tło wskazujące wybór)")]
-    public GameObject selectionBorder; // Możesz wrzucić tutaj mały obiekt ramki jako dziecko slotu
-
-    [HideInInspector] public Sprite cardSprite;
-    [HideInInspector] public string city1;
-    [HideInInspector] public string city2;
-    [HideInInspector] public int points;
-
+    public GameObject selectionBorder;
     private bool isSelected = false;
+    private TicketCardItem assignedTicket; // ZMIANA: Zapamiętujemy cały obiekt biletu
 
-    // Metoda ustawiająca grafikę i dane w slocie
-    public void Setup(Sprite sprite, string c1, string c2, int pts)
+    public void Setup(TicketCardItem ticket)
     {
-        cardSprite = sprite;
-        city1 = c1;
-        city2 = c2;
-        points = pts;
+        assignedTicket = ticket;
 
-        if (cardImage != null)
+        if (cardImage != null && ticket.spriteRenderer != null)
         {
-            cardImage.sprite = cardSprite;
+            cardImage.sprite = ticket.spriteRenderer.sprite;
         }
 
-        SetSelected(false); // Domyślnie niezaznaczone
+        SetSelected(false);
     }
 
-    // Metoda wywoływana po kliknięciu w slot
+    // NOWA METODA: Zwraca zapamiętany bilet po kliknięciu Confirm
+    public TicketCardItem GetAssignedTicket()
+    {
+        return assignedTicket;
+    }
+
     public void OnSlotClicked()
     {
-        isSelected = !isSelected; // Przełączamy stan (zaznaczony / odznaczony)
-        SetSelected(isSelected);
+        isSelected = !isSelected;
+        if (selectionBorder != null)
+            selectionBorder.SetActive(isSelected);
+    }
+
+    public bool IsSelected()
+    {
+        return isSelected;
     }
 
     public void SetSelected(bool selected)
     {
         isSelected = selected;
         if (selectionBorder != null)
-        {
-            selectionBorder.SetActive(isSelected); // Pokazujemy lub ukrywamy ramkę zaznaczenia
-        }
-    }
-
-    public bool IsSelected()
-    {
-        return isSelected;
+            selectionBorder.SetActive(isSelected);
     }
 }

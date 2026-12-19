@@ -83,10 +83,15 @@ public class TurnUIController : MonoBehaviour
         {
             for (int i = 0; i < playerTicketViewers.Length; i++)
             {
-                if (playerTicketViewers[i] != null)
+                if (playerTicketViewers[i] != null && playerTicketViewers[i] != playerTicketViewers[activeIndex])
                 {
-                    playerTicketViewers[i].gameObject.SetActive(i == activeIndex);
+                    playerTicketViewers[i].gameObject.SetActive(false);
                 }
+            }
+
+            if (activeIndex >= 0 && activeIndex < playerTicketViewers.Length && playerTicketViewers[activeIndex] != null)
+            {
+                playerTicketViewers[activeIndex].gameObject.SetActive(true);
             }
         }
 
@@ -120,14 +125,23 @@ public class TurnUIController : MonoBehaviour
             allPlayersUI[index].SetPlayerPoints(currentPoints);
         }
     }
-
-    public void UpdatePlayerTicketsUI(int playerNumber, Sprite newTicketSprite)
+    public void UpdatePlayerTicketsUI(int playerNumber, TicketCardItem newTicket)
     {
         int index = playerNumber - 1;
         if (playerTicketViewers != null && index >= 0 && index < playerTicketViewers.Length &&
-            playerTicketViewers[index] != null && newTicketSprite != null)
+            playerTicketViewers[index] != null && newTicket != null)
         {
-            playerTicketViewers[index].AddTicketToPlayerStack(newTicketSprite);
+            playerTicketViewers[index].AddTicketToPlayerStack(newTicket);
+        }
+    }
+
+    public void SyncPlayerTicketsUI(int playerNumber, List<TicketCardItem> tickets)
+    {
+        int index = playerNumber - 1;
+        if (playerTicketViewers != null && index >= 0 && index < playerTicketViewers.Length &&
+            playerTicketViewers[index] != null)
+        {
+            playerTicketViewers[index].SyncTickets(tickets);
         }
     }
 }

@@ -14,6 +14,9 @@ namespace CoreEngine.Game
         private const string host = "127.0.0.1";
         private const int port = 5000;
 
+        // Training turns this off: serializing + sending the state on every step is pure overhead.
+        public static bool Enabled { get; set; } = true;
+
         public static void SendGameStateUpdate(GameState state)
         {
             byte[] bytes = JsonSerializer.SerializeToUtf8Bytes(state);

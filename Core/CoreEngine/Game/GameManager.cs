@@ -47,6 +47,7 @@ namespace CoreEngine.Game
 
         private bool finalRound = false;
         private int finalRoundTurnsLeft = 0;
+        private int consecutivePasses = 0;
 
         public int TurnNumber { get; private set; } = 0;
 
@@ -101,6 +102,7 @@ namespace CoreEngine.Game
             IsGameOver = false;
             finalRound = false;
             finalRoundTurnsLeft = 0;
+            consecutivePasses = 0;
             TurnNumber = 0;
 
             // 1. Deal 4 train cards to each player
@@ -141,7 +143,8 @@ namespace CoreEngine.Game
 
             resolver?.Invoke(choiceIndex);
 
-            Connection.SendGameStateUpdate(ExportGameState());
+            if (Connection.Enabled)
+                Connection.SendGameStateUpdate(ExportGameState());
         }
 
         public void ReplayStep()
@@ -188,16 +191,25 @@ namespace CoreEngine.Game
             // Check for final round conclusion
             if (finalRound && finalRoundTurnsLeft <= 0)
             {
-                if (recorder.Mode == RecorderMode.Record)
-                    recorder.SaveRecording();
-
-                IsGameOver = true;
-                CalculateFinalScores();
-                AnnounceWinner();
+                FinishGame();
                 return;
             }
 
             List<GameAction> available = GetAvailableActions();
+
+            // Stalled game (decks empty, nothing claimable): the player passes.
+            // If every player has to pass in a row, nobody can ever act again -> end the game.
+            if (available.Count == 0)
+            {
+                consecutivePasses++;
+                Console.WriteLine($"  {CurrentPlayer} has no legal action and passes.");
+                if (consecutivePasses >= Players.Count)
+                    FinishGame();
+                else
+                    EndTurn();
+                return;
+            }
+            consecutivePasses = 0;
             var choices = available.Select(a => new PlayerChoice(a, a.Name)).ToList();
 
             SetPendingChoices(choices, idx =>
@@ -211,6 +223,18 @@ namespace CoreEngine.Game
                     EndTurn();
                 }
             });
+        }
+
+        private void FinishGame()
+        {
+            if (recorder.Mode == RecorderMode.Record)
+                recorder.SaveRecording();
+
+            IsGameOver = true;
+            CurrentChoices = new();
+            pendingChoiceResolver = null;
+            CalculateFinalScores();
+            AnnounceWinner();
         }
 
         public void EndTurn()
@@ -243,14 +267,9 @@ namespace CoreEngine.Game
 
         private List<GameAction> GetAvailableActions()
         {
-            var available = allGameActions
+            return allGameActions
                 .Where(a => a.CanExecute(CurrentPlayer))
                 .ToList();
-
-            if (available.Count == 0)
-                throw new InvalidOperationException($"No actions available for {CurrentPlayer} — corrupted game state.");
-
-            return available;
         }
 
         // ── Flattened Ticket drawing helper (RL-friendly combinatorics) ───────────
@@ -344,8 +363,13 @@ namespace CoreEngine.Game
 
         public void EnforceLocomotiveRule()
         {
+            // Without a cap this loops forever when the deck + discard pile hold mostly
+            // locomotives (players hoarding colored cards) - the training "freeze".
+            int attempts = 0;
             while (FaceUpCards.Count(c => c?.IsLocomotive == true) >= 3)
             {
+                if (++attempts > 3)
+                    break; // not enough colored cards left: keep the market as it is
                 foreach (var card in FaceUpCards)
                     if (card != null) UsedCardsDeck.AddOnBottom(card);
 
